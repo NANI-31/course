@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -749,7 +749,7 @@
     <div class="controls-actions-row">
       <button id="submitExamBtn" class="primary" style="display:none;">Submit Exam</button>
       <button id="resetBtn" title="Clear saved answers for this quiz">Reset</button>
-      <button id="themeBtn" title="Toggle Dark/Light Theme">Dark</button>
+      <button id="themeBtn" title="Toggle Dark/Light Theme">Light</button>
     </div>
   </div>
 </header>
@@ -1475,12 +1475,12 @@ function applyTheme(t) {
   try { localStorage.setItem("masai_quiz_theme", t); } catch (e) {}
 }
 themeBtn.addEventListener("click", () => {
-  const cur = document.documentElement.getAttribute("data-theme") || "light";
+  const cur = document.documentElement.getAttribute("data-theme") || "dark";
   applyTheme(cur === "dark" ? "light" : "dark");
 });
 try {
-  const savedTheme = localStorage.getItem("masai_quiz_theme");
-  if (savedTheme) applyTheme(savedTheme);
+  const savedTheme = localStorage.getItem("masai_quiz_theme") || "dark";
+  applyTheme(savedTheme);
 } catch (e) {}
 
 document.addEventListener("keydown", (e) => {
