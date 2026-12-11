@@ -605,6 +605,7 @@
     </div>
     <div class="controls-actions-row">
       <button id="submitExamBtn" class="primary" style="display:none;">Submit Exam</button>
+      <button id="revealBtn" class="active-pill" title="Toggle Reveal Answers &amp; Explanations">Reveal: ON</button>
       <button id="resetBtn" title="Clear saved answers for this test">Reset</button>
       <button id="themeBtn" title="Toggle Dark/Light Theme">Dark</button>
     </div>
@@ -675,6 +676,7 @@ const QUIZ_DATA = {"slug": "m2_21_decision_trees", "title": "Module 2 · 21. Dec
 const STORAGE_PREFIX = "masai_quiz_v1::" + QUIZ_DATA.slug;
 let currentDeckKey = "mock125";
 let mode = "practice";
+let revealAll = true;
 let filterKey = "all";
 let currentPos = 0;
 let timerInterval = null;
@@ -734,7 +736,7 @@ function isCorrect(q) {
 
 function isRevealed(q) {
   if (mode === "exam") return state.submitted;
-  return Boolean(state.checked[q.uid]);
+  return revealAll || Boolean(state.checked[q.uid]);
 }
 
 function getFilteredQuestions() {
@@ -1107,14 +1109,16 @@ function render() {
     } else {
       expectedStr = `Correct Answer: ${q.correct.join(", ")}`;
     }
+    const answered = isAnswered(q);
+    const verdictClass = (ok || (!answered && mode === "practice")) ? "ok" : "bad";
     const verdictText = ok
       ? `Correct! (${expectedStr})`
-      : isAnswered(q)
+      : answered
         ? `Incorrect. ${expectedStr}`
-        : `Not Answered. ${expectedStr}`;
+        : (mode === "practice" ? `${expectedStr}` : `Not Answered. ${expectedStr}`);
 
     explEl.style.display = "block";
-    explEl.innerHTML = `<div class="verdict ${ok ? "ok" : "bad"}">${escHtml(verdictText)}</div>
+    explEl.innerHTML = `<div class="verdict ${verdictClass}">${escHtml(verdictText)}</div>
       <div class="expl-body">${renderMarkdown(q.explanation)}</div>`;
   } else {
     explEl.style.display = "none";
@@ -1213,6 +1217,16 @@ document.getElementById("submitExamBtn").addEventListener("click", () => {
   render();
 });
 
+const revealBtn = document.getElementById("revealBtn");
+if (revealBtn) {
+  revealBtn.addEventListener("click", () => {
+    revealAll = !revealAll;
+    revealBtn.textContent = revealAll ? "Reveal: ON" : "Reveal: OFF";
+    revealBtn.classList.toggle("active-pill", revealAll);
+    closeControlsDialog();
+    render();
+  });
+}
 document.getElementById("resetBtn").addEventListener("click", () => {
   if (!confirm("Reset all saved answers and progress for this test?")) return;
   state = defaultState();
