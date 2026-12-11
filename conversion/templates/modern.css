@@ -1,0 +1,285 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Fira+Code:wght@400;500&display=swap');
+
+:root {
+    --primary: #2563eb;
+    --primary-light: #eff6ff;
+    --primary-dark: #1d4ed8;
+    --text-main: #111827;
+    --text-muted: #4b5563;
+    --bg-code: #f8fafc;
+    --text-code: #111827;
+    --border-color: #e2e8f0;
+    --bg-subtle: #f8fafc;
+}
+
+@page {
+    size: A4;
+    margin: 12mm 16mm 12mm 16mm;
+    @bottom-right {
+        content: counter(page);
+        font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 8.5pt;
+        font-weight: 600;
+        color: #94a3b8;
+    }
+}
+
+/* Hide Pandoc default title block/filename header */
+header,
+#title-block-header {
+    display: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    height: 0 !important;
+    min-height: 0 !important;
+    line-height: 0 !important;
+    border: none !important;
+}
+
+@media print {
+    body {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+    
+    h1, h2, h3, h4 {
+        break-after: avoid;
+        page-break-after: avoid;
+    }
+
+    table, pre, blockquote, figure {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: var(--text-main);
+    font-weight: 400;
+    line-height: 1.68;
+    font-size: 10.5pt;
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+    color: #0f172a;
+    font-weight: 700;
+    margin-top: 1.8em;
+    margin-bottom: 0.6em;
+    line-height: 1.3;
+}
+
+/* Ensure the first visible element on page 1 has zero top margin/padding */
+body > *:first-child,
+body > header + *,
+body > #title-block-header + *,
+body > section:first-child,
+body > section:first-child > *:first-child,
+h1:first-of-type,
+h2:first-of-type,
+p:first-of-type:first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+h1 {
+    font-size: 24pt;
+    letter-spacing: -0.02em;
+    color: var(--primary);
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 0.3em;
+    margin-bottom: 0.8em;
+}
+
+h2 {
+    font-size: 16pt;
+    letter-spacing: -0.01em;
+    color: #0f172a;
+    border-left: 4px solid var(--primary);
+    padding-left: 10px;
+    margin-top: 1.6em;
+}
+
+h3 {
+    font-size: 13pt;
+    color: #0f172a;
+    margin-top: 1.4em;
+}
+
+h4 {
+    font-size: 11pt;
+    color: #1e293b;
+}
+
+/* Paragraphs & Text */
+p {
+    color: var(--text-main);
+    margin-top: 0;
+    margin-bottom: 1em;
+}
+
+strong {
+    font-weight: 600;
+    color: #0f172a;
+}
+
+em {
+    font-style: italic;
+    color: #374151;
+}
+
+a {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* Code & Syntax */
+code {
+    font-family: 'Fira Code', Consolas, "Courier New", monospace;
+    font-size: 88%;
+    background-color: var(--primary-light);
+    color: var(--primary-dark);
+    padding: 0.2em 0.45em;
+    border-radius: 5px;
+    border: 1px solid #dbeafe;
+}
+
+pre {
+    background-color: var(--bg-code);
+    color: var(--text-code);
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid var(--primary);
+    padding: 14px 18px;
+    border-radius: 6px;
+    overflow-x: auto;
+    margin: 1.2em 0;
+    font-size: 9.5pt;
+    line-height: 1.6;
+}
+
+pre code {
+    background: transparent;
+    color: inherit;
+    padding: 0;
+    border: none;
+    font-family: 'Fira Code', Consolas, "Courier New", monospace;
+    font-size: inherit;
+    line-height: inherit;
+}
+
+/* Enhanced High-Contrast Syntax Highlighting */
+code span.im, code span.kw, code span.cf { color: #cf222e !important; font-weight: 600; } /* import, as, def, return */
+code span.bu { color: #8250df !important; font-weight: 600; } /* print, len, sum */
+code span.fu { color: #8250df !important; } /* functions like read_csv, head */
+code span.st, code span.ch { color: #0a3069 !important; font-weight: 500; } /* strings "data.csv" */
+code span.op { color: #24292e !important; } /* operators =, +, - */
+code span.co { color: #6e7781 !important; font-style: italic; } /* comments */
+code span.dv, code span.fl { color: #0550ae !important; font-weight: 500; } /* numbers */
+code span.va { color: #1e293b !important; } /* variables */
+code span.dt { color: #cf222e !important; } /* types */
+
+/* Blockquotes / Callout Panels */
+blockquote {
+    margin: 1.4em 0;
+    padding: 12px 18px;
+    background-color: var(--bg-subtle);
+    border-left: 4px solid var(--primary);
+    border-radius: 0 8px 8px 0;
+    color: #1f2937;
+    font-weight: 400;
+    font-size: 10.5pt;
+    border-top: 1px solid var(--border-color);
+    border-right: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+blockquote p:last-child {
+    margin-bottom: 0;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin: 1.5em 0;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    font-size: 10pt;
+}
+
+th {
+    background-color: #f1f5f9;
+    color: #0f172a;
+    font-weight: 600;
+    text-align: left;
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border-color);
+    border-right: 1px solid var(--border-color);
+    font-size: 9.5pt;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+td {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border-color);
+    border-right: 1px solid var(--border-color);
+    color: #1f2937;
+    font-weight: 400;
+}
+
+th:last-child,
+td:last-child {
+    border-right: none;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:nth-child(even) td {
+    background-color: #fafbfd;
+}
+
+/* Lists */
+ul, ol {
+    padding-left: 48px;
+}
+
+li::marker {
+    color: var(--primary);
+}
+
+/* Nested lists */
+ul ul, ol ol, ul ol, ol ul {
+    padding-left: 28px;
+}
+
+/* Images & Figures */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin: 1em 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+/* Horizontal Rule */
+hr {
+    border: none;
+    height: 1px;
+    background: linear-gradient(to right, var(--border-color), #94a3b8, var(--border-color));
+    margin: 2em 0;
+}

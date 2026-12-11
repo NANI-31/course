@@ -1,0 +1,18 @@
+Al Prompt to Use:
+Please write a professional summary for my Al/ML resume based on the details
+below.
+I
+Role:
+Additional Inputs:
+Instructions:
+Begin the summary with a strong and relevant adjective suitable for Al/ML roles.
+Include key applied ML skills and relevant soft skills for the role.
+Keep it short and impactful only 3-4 sentences.
+Use professional, industry-standard language with relevant Al/ML keywords.
+Do not use pronouns like I, me, my, etc.
+Limit the summary to 45 words maximum.
+Use simple, clear English that sounds professional and easy to understand.
+
+Example Input:
+Role: Al Engineer
+Additional Inputs: Experience building ML models for classification tasks, preparing datasets, evaluating model performance, and integrating model outputs into small applications or APIs. Comfortable with Python-based ML workflows and collaborating with engineers on feature implementation.

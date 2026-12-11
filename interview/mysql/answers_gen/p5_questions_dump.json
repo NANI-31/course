@@ -1,0 +1,3761 @@
+{
+  "27. MySQL Transactions and ACID Properties.md": [
+    {
+      "num": 1,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "What is a transaction in MySQL?"
+    },
+    {
+      "num": 2,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "Why are transactions required in relational databases?"
+    },
+    {
+      "num": 3,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "What is the purpose of the `START TRANSACTION` statement?"
+    },
+    {
+      "num": 4,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "What is the difference between `START TRANSACTION` and `BEGIN`?"
+    },
+    {
+      "num": 5,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "What is the purpose of the `COMMIT` statement?"
+    },
+    {
+      "num": 6,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "What is the purpose of the `ROLLBACK` statement?"
+    },
+    {
+      "num": 7,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "What happens when you execute `COMMIT` inside a transaction?"
+    },
+    {
+      "num": 8,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "What happens when you execute `ROLLBACK` inside a transaction?"
+    },
+    {
+      "num": 9,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "What is the default autocommit mode in MySQL?"
+    },
+    {
+      "num": 10,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "What is the purpose of the `autocommit` system variable?"
+    },
+    {
+      "num": 11,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "How do you disable autocommit in MySQL?"
+    },
+    {
+      "num": 12,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "How do you enable autocommit in MySQL?"
+    },
+    {
+      "num": 13,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "What is a SAVEPOINT in a transaction?"
+    },
+    {
+      "num": 14,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "What is the purpose of the `SAVEPOINT` statement?"
+    },
+    {
+      "num": 15,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "What is the purpose of the `ROLLBACK TO SAVEPOINT` statement?"
+    },
+    {
+      "num": 16,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "What is the purpose of the `RELEASE SAVEPOINT` statement?"
+    },
+    {
+      "num": 17,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "What is the difference between `ROLLBACK` and `ROLLBACK TO SAVEPOINT`?"
+    },
+    {
+      "num": 18,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "Can you create multiple savepoints inside a single transaction?"
+    },
+    {
+      "num": 19,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "What happens when you create a savepoint with an existing savepoint name?"
+    },
+    {
+      "num": 20,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "Does executing `COMMIT` remove all savepoints in the current transaction?"
+    },
+    {
+      "num": 21,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "How do you execute multiple INSERT statements within a single transaction?"
+    },
+    {
+      "num": 22,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "How do you update multiple tables within a single transaction?"
+    },
+    {
+      "num": 23,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "What happens if one SQL statement fails inside a transaction?"
+    },
+    {
+      "num": 24,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "Can you execute SELECT statements inside a transaction?"
+    },
+    {
+      "num": 25,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "Can you execute DDL statements such as CREATE, ALTER, and DROP inside a transaction?"
+    },
+    {
+      "num": 26,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "What is the difference between implicit commit and explicit commit?"
+    },
+    {
+      "num": 27,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "What happens when a database connection is terminated before COMMIT?"
+    },
+    {
+      "num": 28,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "Can you start a new transaction while another transaction is already active?"
+    },
+    {
+      "num": 29,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "What is the difference between transactional and non-transactional storage engines?"
+    },
+    {
+      "num": 30,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "How do you check whether a MySQL table supports transactions?"
+    },
+    {
+      "num": 31,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "What happens when you execute `SET autocommit = 0` and perform multiple SQL operations?"
+    },
+    {
+      "num": 32,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "How does MySQL handle transactions when autocommit is disabled?"
+    },
+    {
+      "num": 33,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "What is the difference between `BEGIN`, `START TRANSACTION`, and `SET autocommit = 0`?"
+    },
+    {
+      "num": 34,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "How do transaction boundaries affect the consistency of database operations?"
+    },
+    {
+      "num": 35,
+      "section": "27.1 Transaction Basics (1\u201335)",
+      "title": "How would you troubleshoot a transaction that is not committing or rolling back as expected?"
+    },
+    {
+      "num": 36,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "What are ACID properties in database transactions?"
+    },
+    {
+      "num": 37,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "What is Atomicity in database transactions?"
+    },
+    {
+      "num": 38,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "What is Consistency in database transactions?"
+    },
+    {
+      "num": 39,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "What is Isolation in database transactions?"
+    },
+    {
+      "num": 40,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "What is Durability in database transactions?"
+    },
+    {
+      "num": 41,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "Why are ACID properties important in relational databases?"
+    },
+    {
+      "num": 42,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "How does Atomicity ensure that a transaction is completed fully or not at all?"
+    },
+    {
+      "num": 43,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "How does Consistency maintain database integrity?"
+    },
+    {
+      "num": 44,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "How does Isolation prevent transactions from interfering with each other?"
+    },
+    {
+      "num": 45,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "How does Durability ensure that committed data is not lost?"
+    },
+    {
+      "num": 46,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "How does MySQL implement ACID properties?"
+    },
+    {
+      "num": 47,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "Why is InnoDB the preferred storage engine for transaction processing?"
+    },
+    {
+      "num": 48,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "How does the InnoDB storage engine support transactions?"
+    },
+    {
+      "num": 49,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "What is the role of the InnoDB redo log in transaction durability?"
+    },
+    {
+      "num": 50,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "What is the role of the InnoDB undo log in transaction processing?"
+    },
+    {
+      "num": 51,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "How does InnoDB use rollback to maintain atomicity?"
+    },
+    {
+      "num": 52,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "How does MySQL maintain consistency using constraints and transactions?"
+    },
+    {
+      "num": 53,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "What is transaction isolation in MySQL?"
+    },
+    {
+      "num": 54,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "What are the different transaction isolation levels supported by MySQL?"
+    },
+    {
+      "num": 55,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "What is the difference between READ UNCOMMITTED and READ COMMITTED?"
+    },
+    {
+      "num": 56,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "What is the difference between READ COMMITTED and REPEATABLE READ?"
+    },
+    {
+      "num": 57,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "What is the difference between REPEATABLE READ and SERIALIZABLE?"
+    },
+    {
+      "num": 58,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "What is the default transaction isolation level in MySQL?"
+    },
+    {
+      "num": 59,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "What is a dirty read, and how can transaction isolation prevent it?"
+    },
+    {
+      "num": 60,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "What is a non-repeatable read, and why does it occur?"
+    },
+    {
+      "num": 61,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "What is a phantom read, and how does InnoDB handle it?"
+    },
+    {
+      "num": 62,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "What is the difference between dirty reads, non-repeatable reads, and phantom reads?"
+    },
+    {
+      "num": 63,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "How does MVCC (Multi-Version Concurrency Control) work in InnoDB?"
+    },
+    {
+      "num": 64,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "What is the relationship between MVCC, undo logs, and transaction isolation?"
+    },
+    {
+      "num": 65,
+      "section": "27.2 ACID Properties (36\u201365)",
+      "title": "How do redo logs, undo logs, and the doublewrite buffer contribute to InnoDB crash recovery and durability?"
+    },
+    {
+      "num": 66,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "How would you implement a simple banking transaction using SQL?"
+    },
+    {
+      "num": 67,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "Why should a debit and credit operation be executed within the same transaction?"
+    },
+    {
+      "num": 68,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "How do you insert records into multiple related tables within a single transaction?"
+    },
+    {
+      "num": 69,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "How do you safely update multiple records using a transaction?"
+    },
+    {
+      "num": 70,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "How do you prevent partial data updates when multiple SQL statements are executed?"
+    },
+    {
+      "num": 71,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "How would you use COMMIT and ROLLBACK when inserting customer and order records?"
+    },
+    {
+      "num": 72,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "How do you use SAVEPOINT when executing multiple related database operations?"
+    },
+    {
+      "num": 73,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "How do you handle errors during transaction execution?"
+    },
+    {
+      "num": 74,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "What is the importance of defining transaction boundaries?"
+    },
+    {
+      "num": 75,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "When should you COMMIT a transaction in an application?"
+    },
+    {
+      "num": 76,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "How would you transfer money between two bank accounts while maintaining data consistency?"
+    },
+    {
+      "num": 77,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "How do you ensure that a bank account balance never becomes negative during a withdrawal transaction?"
+    },
+    {
+      "num": 78,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "How would you process an order involving customer details, order details, and payment records within one transaction?"
+    },
+    {
+      "num": 79,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "How do you handle a failure that occurs after the first INSERT but before the second INSERT?"
+    },
+    {
+      "num": 80,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "How would you implement error recovery using ROLLBACK and SAVEPOINT?"
+    },
+    {
+      "num": 81,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "How do you execute batch INSERT operations within a transaction?"
+    },
+    {
+      "num": 82,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "What are the advantages and disadvantages of processing large batches inside a single transaction?"
+    },
+    {
+      "num": 83,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "How do you safely perform bulk UPDATE and DELETE operations using transactions?"
+    },
+    {
+      "num": 84,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "How do you handle duplicate records or constraint violations during a transaction?"
+    },
+    {
+      "num": 85,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "What happens if two users attempt to update the same account balance simultaneously?"
+    },
+    {
+      "num": 86,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "What is a deadlock in MySQL, and how can it occur during transaction execution?"
+    },
+    {
+      "num": 87,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "How does InnoDB detect and resolve deadlocks?"
+    },
+    {
+      "num": 88,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "What is a lock wait timeout, and how is it different from a deadlock?"
+    },
+    {
+      "num": 89,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "How do row-level locks help maintain consistency during concurrent transactions?"
+    },
+    {
+      "num": 90,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "What is the difference between shared locks and exclusive locks?"
+    },
+    {
+      "num": 91,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "How do you use `SELECT ... FOR UPDATE` to prevent concurrent updates to critical records?"
+    },
+    {
+      "num": 92,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "How do you implement a reliable inventory deduction transaction when multiple customers purchase the same product simultaneously?"
+    },
+    {
+      "num": 93,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "How would you design a transaction to process payments, update order status, and reduce inventory safely?"
+    },
+    {
+      "num": 94,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "What are the best practices for handling transaction failures in a production application?"
+    },
+    {
+      "num": 95,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "How do you implement retry logic when a transaction fails because of a deadlock?"
+    },
+    {
+      "num": 96,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "Why should long-running transactions be avoided?"
+    },
+    {
+      "num": 97,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "What problems can occur when a transaction remains open for a long time?"
+    },
+    {
+      "num": 98,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "How do you maintain transaction consistency when processing millions of records in batches?"
+    },
+    {
+      "num": 99,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "How would you troubleshoot a production issue involving incomplete transactions, deadlocks, and inconsistent data?"
+    },
+    {
+      "num": 100,
+      "section": "27.3 Transaction Use Cases (66\u2013100)",
+      "title": "Design a complete banking transaction system using MySQL that supports money transfers, balance validation, concurrent transactions, error handling, COMMIT, ROLLBACK, and deadlock recovery."
+    },
+    {
+      "num": 1,
+      "section": "Recommended Interview Preparation Order",
+      "title": "Questions 1\u201315: Understand transaction fundamentals and basic SQL transaction commands."
+    },
+    {
+      "num": 2,
+      "section": "Recommended Interview Preparation Order",
+      "title": "Questions 16\u201335: Practice savepoints, autocommit, transaction boundaries, and error handling."
+    },
+    {
+      "num": 3,
+      "section": "Recommended Interview Preparation Order",
+      "title": "Questions 36\u201350: Master ACID properties and InnoDB transaction support."
+    },
+    {
+      "num": 4,
+      "section": "Recommended Interview Preparation Order",
+      "title": "Questions 51\u201365: Focus on isolation levels, MVCC, redo logs, and undo logs."
+    },
+    {
+      "num": 5,
+      "section": "Recommended Interview Preparation Order",
+      "title": "Questions 66\u201385: Practice real-world banking, order processing, batch operations, and transaction recovery."
+    },
+    {
+      "num": 6,
+      "section": "Recommended Interview Preparation Order",
+      "title": "Questions 86\u2013100: Prepare for advanced topics such as deadlocks, locks, concurrency, and production-level transaction design."
+    }
+  ],
+  "28. MySQL Concurrency, Locking, and Deadlocks.md": [
+    {
+      "num": 1,
+      "section": "28.1 Concurrency Basics (Questions 1\u201325)",
+      "title": "What is concurrency in MySQL, and why is it important in database applications?"
+    },
+    {
+      "num": 2,
+      "section": "28.1 Concurrency Basics (Questions 1\u201325)",
+      "title": "What is a concurrent transaction? Explain with a real-world example."
+    },
+    {
+      "num": 3,
+      "section": "28.1 Concurrency Basics (Questions 1\u201325)",
+      "title": "How does MySQL handle multiple transactions accessing the same table simultaneously?"
+    },
+    {
+      "num": 4,
+      "section": "28.1 Concurrency Basics (Questions 1\u201325)",
+      "title": "What happens when multiple transactions read the same row at the same time?"
+    },
+    {
+      "num": 5,
+      "section": "28.1 Concurrency Basics (Questions 1\u201325)",
+      "title": "Can multiple transactions read the same record simultaneously? Explain how MySQL handles this."
+    },
+    {
+      "num": 6,
+      "section": "28.1 Concurrency Basics (Questions 1\u201325)",
+      "title": "What happens when two transactions try to update the same row simultaneously?"
+    },
+    {
+      "num": 7,
+      "section": "28.1 Concurrency Basics (Questions 1\u201325)",
+      "title": "What is the difference between a read transaction and a write transaction?"
+    },
+    {
+      "num": 8,
+      "section": "28.1 Concurrency Basics (Questions 1\u201325)",
+      "title": "What is the difference between a read-only transaction and a read-write transaction?"
+    },
+    {
+      "num": 9,
+      "section": "28.1 Concurrency Basics (Questions 1\u201325)",
+      "title": "What is transaction isolation in MySQL?"
+    },
+    {
+      "num": 10,
+      "section": "28.1 Concurrency Basics (Questions 1\u201325)",
+      "title": "What are the four transaction isolation levels supported by MySQL?"
+    },
+    {
+      "num": 11,
+      "section": "28.1 Concurrency Basics (Questions 1\u201325)",
+      "title": "Explain READ UNCOMMITTED isolation level with an example."
+    },
+    {
+      "num": 12,
+      "section": "28.1 Concurrency Basics (Questions 1\u201325)",
+      "title": "Explain READ COMMITTED isolation level with an example."
+    },
+    {
+      "num": 13,
+      "section": "28.1 Concurrency Basics (Questions 1\u201325)",
+      "title": "Explain REPEATABLE READ isolation level with an example."
+    },
+    {
+      "num": 14,
+      "section": "28.1 Concurrency Basics (Questions 1\u201325)",
+      "title": "Explain SERIALIZABLE isolation level with an example."
+    },
+    {
+      "num": 15,
+      "section": "28.1 Concurrency Basics (Questions 1\u201325)",
+      "title": "What is the difference between READ COMMITTED and REPEATABLE READ?"
+    },
+    {
+      "num": 16,
+      "section": "28.1 Concurrency Basics (Questions 1\u201325)",
+      "title": "What are dirty reads, non-repeatable reads, and phantom reads?"
+    },
+    {
+      "num": 17,
+      "section": "28.1 Concurrency Basics (Questions 1\u201325)",
+      "title": "How does MySQL InnoDB prevent dirty reads?"
+    },
+    {
+      "num": 18,
+      "section": "28.1 Concurrency Basics (Questions 1\u201325)",
+      "title": "What is Multi-Version Concurrency Control (MVCC) in MySQL?"
+    },
+    {
+      "num": 19,
+      "section": "28.1 Concurrency Basics (Questions 1\u201325)",
+      "title": "How does MVCC allow multiple transactions to read data simultaneously?"
+    },
+    {
+      "num": 20,
+      "section": "28.1 Concurrency Basics (Questions 1\u201325)",
+      "title": "What is the difference between MVCC and locking?"
+    },
+    {
+      "num": 21,
+      "section": "28.1 Concurrency Basics (Questions 1\u201325)",
+      "title": "What is lock contention in MySQL?"
+    },
+    {
+      "num": 22,
+      "section": "28.1 Concurrency Basics (Questions 1\u201325)",
+      "title": "What are the common reasons for lock contention in a production database?"
+    },
+    {
+      "num": 23,
+      "section": "28.1 Concurrency Basics (Questions 1\u201325)",
+      "title": "How does a long-running transaction affect concurrent transactions?"
+    },
+    {
+      "num": 24,
+      "section": "28.1 Concurrency Basics (Questions 1\u201325)",
+      "title": "What happens when a transaction remains open without COMMIT or ROLLBACK?"
+    },
+    {
+      "num": 25,
+      "section": "28.1 Concurrency Basics (Questions 1\u201325)",
+      "title": "How can you improve database concurrency in a high-traffic MySQL application?"
+    },
+    {
+      "num": 26,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "What is a shared lock (S lock) in MySQL?"
+    },
+    {
+      "num": 27,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "What is an exclusive lock (X lock) in MySQL?"
+    },
+    {
+      "num": 28,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "What is the difference between shared locks and exclusive locks?"
+    },
+    {
+      "num": 29,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "How do you acquire a shared lock using `SELECT ... FOR SHARE`?"
+    },
+    {
+      "num": 30,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "How do you acquire an exclusive lock using `SELECT ... FOR UPDATE`?"
+    },
+    {
+      "num": 31,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "Can multiple transactions acquire shared locks on the same record simultaneously?"
+    },
+    {
+      "num": 32,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "Can a transaction acquire an exclusive lock when another transaction already holds a shared lock?"
+    },
+    {
+      "num": 33,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "What happens when two transactions try to acquire exclusive locks on the same row?"
+    },
+    {
+      "num": 34,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "What is the difference between a normal SELECT statement and SELECT ... FOR UPDATE?"
+    },
+    {
+      "num": 35,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "What is the difference between SELECT ... FOR SHARE and SELECT ... FOR UPDATE?"
+    },
+    {
+      "num": 36,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "What is a record lock in MySQL InnoDB?"
+    },
+    {
+      "num": 37,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "What is a gap lock in MySQL?"
+    },
+    {
+      "num": 38,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "What is a next-key lock in MySQL?"
+    },
+    {
+      "num": 39,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "What is the difference between record locks, gap locks, and next-key locks?"
+    },
+    {
+      "num": 40,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "Why does InnoDB use gap locks?"
+    },
+    {
+      "num": 41,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "How do gap locks prevent phantom reads?"
+    },
+    {
+      "num": 42,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "Under which isolation level does InnoDB commonly use gap locking?"
+    },
+    {
+      "num": 43,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "Can two transactions acquire gap locks on the same index gap simultaneously?"
+    },
+    {
+      "num": 44,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "Can an INSERT statement be blocked by a gap lock?"
+    },
+    {
+      "num": 45,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "What is an insert intention lock in MySQL?"
+    },
+    {
+      "num": 46,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "What is the difference between an insert intention lock and a gap lock?"
+    },
+    {
+      "num": 47,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "How does an index affect record locking in MySQL?"
+    },
+    {
+      "num": 48,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "What happens when a SELECT ... FOR UPDATE query does not use an appropriate index?"
+    },
+    {
+      "num": 49,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "Why can a query without a proper index cause more rows to be locked than expected?"
+    },
+    {
+      "num": 50,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "How do unique indexes affect gap locking?"
+    },
+    {
+      "num": 51,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "What are intention locks in MySQL?"
+    },
+    {
+      "num": 52,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "What is the difference between intention shared (IS) and intention exclusive (IX) locks?"
+    },
+    {
+      "num": 53,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "Why does InnoDB use intention locks?"
+    },
+    {
+      "num": 54,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "What is the relationship between intention locks and table-level locks?"
+    },
+    {
+      "num": 55,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "What is a table lock in MySQL?"
+    },
+    {
+      "num": 56,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "What is the difference between table-level locking and row-level locking?"
+    },
+    {
+      "num": 57,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "What are metadata locks (MDL) in MySQL?"
+    },
+    {
+      "num": 58,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "Why does MySQL acquire metadata locks during DDL and DML operations?"
+    },
+    {
+      "num": 59,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "What happens when an ALTER TABLE statement executes while another transaction is accessing the same table?"
+    },
+    {
+      "num": 60,
+      "section": "28.2 Locking Mechanisms (Questions 26\u201365)",
+      "title": "What is lock escalation? Does InnoDB automatically escalate row locks to table locks?"
+    },
+    {
+      "num": 61,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "What is a deadlock in MySQL?"
+    },
+    {
+      "num": 62,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "How does a deadlock occur between two concurrent transactions?"
+    },
+    {
+      "num": 63,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "What are the four necessary conditions for a deadlock?"
+    },
+    {
+      "num": 64,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "Can you explain a deadlock using two UPDATE statements?"
+    },
+    {
+      "num": 65,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "What is the difference between a deadlock and a lock wait timeout?"
+    },
+    {
+      "num": 66,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "Why do deadlocks occur even when using the InnoDB storage engine?"
+    },
+    {
+      "num": 67,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "Can two transactions deadlock when updating different rows in the same table?"
+    },
+    {
+      "num": 68,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "How can different orders of updating rows cause deadlocks?"
+    },
+    {
+      "num": 69,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "What is a circular wait condition in database transactions?"
+    },
+    {
+      "num": 70,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "Can SELECT ... FOR UPDATE statements cause deadlocks?"
+    },
+    {
+      "num": 71,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "How does MySQL InnoDB detect deadlocks?"
+    },
+    {
+      "num": 72,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "What is the role of the InnoDB deadlock detector?"
+    },
+    {
+      "num": 73,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "How does InnoDB decide which transaction to roll back during a deadlock?"
+    },
+    {
+      "num": 74,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "What happens to a transaction when MySQL detects a deadlock?"
+    },
+    {
+      "num": 75,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "Does MySQL automatically retry a transaction after a deadlock?"
+    },
+    {
+      "num": 76,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "What is the purpose of the `innodb_deadlock_detect` system variable?"
+    },
+    {
+      "num": 77,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "What is `SHOW ENGINE INNODB STATUS` used for?"
+    },
+    {
+      "num": 78,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "How do you identify the latest deadlock using `SHOW ENGINE INNODB STATUS`?"
+    },
+    {
+      "num": 79,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "What information can you extract from the LATEST DETECTED DEADLOCK section?"
+    },
+    {
+      "num": 80,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "How can you identify which SQL statements caused a deadlock?"
+    },
+    {
+      "num": 81,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "What is a lock wait timeout in MySQL?"
+    },
+    {
+      "num": 82,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "What is the purpose of the `innodb_lock_wait_timeout` variable?"
+    },
+    {
+      "num": 83,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "What is the default InnoDB lock wait timeout?"
+    },
+    {
+      "num": 84,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "What happens when a transaction exceeds the lock wait timeout?"
+    },
+    {
+      "num": 85,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "What is the difference between `innodb_lock_wait_timeout` and deadlock detection?"
+    },
+    {
+      "num": 86,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "What is the difference between `innodb_lock_wait_timeout` and `lock_wait_timeout`?"
+    },
+    {
+      "num": 87,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "How do you identify transactions that are currently waiting for locks?"
+    },
+    {
+      "num": 88,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "How can you investigate blocking and waiting transactions using `performance_schema`?"
+    },
+    {
+      "num": 89,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "How do you identify long-running transactions that are holding locks?"
+    },
+    {
+      "num": 90,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "How can you troubleshoot a query that is frequently blocked by other transactions?"
+    },
+    {
+      "num": 91,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "What are the best practices for preventing deadlocks in MySQL?"
+    },
+    {
+      "num": 92,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "Why should transactions access tables and rows in a consistent order?"
+    },
+    {
+      "num": 93,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "How can proper indexing reduce lock contention and deadlocks?"
+    },
+    {
+      "num": 94,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "Why should transactions be kept as short as possible?"
+    },
+    {
+      "num": 95,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "How can batch processing reduce locking problems?"
+    },
+    {
+      "num": 96,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "How do you implement a retry mechanism when a deadlock occurs?"
+    },
+    {
+      "num": 97,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "What is exponential backoff, and how can it help with transaction retries?"
+    },
+    {
+      "num": 98,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "Two users try to purchase the last available product simultaneously. How would you prevent overselling using MySQL transactions and locks?"
+    },
+    {
+      "num": 99,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "Two transactions update the same two employee records in opposite order. How would you identify, reproduce conceptually, and resolve this deadlock?"
+    },
+    {
+      "num": 100,
+      "section": "28.3 Deadlocks and Lock Handling (Questions 61\u2013100)",
+      "title": "In a high-traffic banking application, how would you design transaction handling to minimize lock contention, prevent deadlocks, and maintain data consistency?"
+    },
+    {
+      "num": 1,
+      "section": "Recommended interview preparation order",
+      "title": "First: Understand transactions, isolation levels, and MVCC."
+    },
+    {
+      "num": 2,
+      "section": "Recommended interview preparation order",
+      "title": "Second: Master shared locks, exclusive locks, record locks, gap locks, and next-key locks."
+    },
+    {
+      "num": 3,
+      "section": "Recommended interview preparation order",
+      "title": "Third: Practice `SELECT ... FOR UPDATE`, `SELECT ... FOR SHARE`, and concurrent UPDATE statements."
+    },
+    {
+      "num": 4,
+      "section": "Recommended interview preparation order",
+      "title": "Fourth: Understand deadlock detection, deadlock recovery, and lock wait timeouts."
+    },
+    {
+      "num": 5,
+      "section": "Recommended interview preparation order",
+      "title": "Finally: Practice real-world scenarios involving banking, inventory, payments, and concurrent user updates."
+    }
+  ],
+  "29. Transaction Isolation Levels and MVCC.md": [
+    {
+      "num": 1,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "What is transaction isolation in SQL?"
+    },
+    {
+      "num": 2,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "Why are transaction isolation levels required in databases?"
+    },
+    {
+      "num": 3,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "What are the four standard transaction isolation levels?"
+    },
+    {
+      "num": 4,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "What is the READ UNCOMMITTED isolation level?"
+    },
+    {
+      "num": 5,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "What is the READ COMMITTED isolation level?"
+    },
+    {
+      "num": 6,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "What is the REPEATABLE READ isolation level?"
+    },
+    {
+      "num": 7,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "What is the SERIALIZABLE isolation level?"
+    },
+    {
+      "num": 8,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "What is the difference between READ UNCOMMITTED and READ COMMITTED?"
+    },
+    {
+      "num": 9,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "What is the difference between READ COMMITTED and REPEATABLE READ?"
+    },
+    {
+      "num": 10,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "What is the difference between REPEATABLE READ and SERIALIZABLE?"
+    },
+    {
+      "num": 11,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "What is the default transaction isolation level in MySQL?"
+    },
+    {
+      "num": 12,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "Why does MySQL use REPEATABLE READ as its default isolation level?"
+    },
+    {
+      "num": 13,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "How do you check the current transaction isolation level in MySQL?"
+    },
+    {
+      "num": 14,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "How do you change the transaction isolation level for the current session?"
+    },
+    {
+      "num": 15,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "How do you set the transaction isolation level globally in MySQL?"
+    },
+    {
+      "num": 16,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "What is the difference between session-level and global transaction isolation settings?"
+    },
+    {
+      "num": 17,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "How do you set the isolation level for a specific transaction using `SET TRANSACTION`?"
+    },
+    {
+      "num": 18,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "What is the difference between `SET SESSION TRANSACTION ISOLATION LEVEL` and `SET TRANSACTION ISOLATION LEVEL`?"
+    },
+    {
+      "num": 19,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "Can you change the isolation level after a transaction has already started?"
+    },
+    {
+      "num": 20,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "How does the isolation level affect concurrent transactions?"
+    },
+    {
+      "num": 21,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "Which isolation level provides the highest level of transaction isolation?"
+    },
+    {
+      "num": 22,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "Which isolation level provides the best balance between concurrency and consistency?"
+    },
+    {
+      "num": 23,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "What are the performance implications of using SERIALIZABLE isolation?"
+    },
+    {
+      "num": 24,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "How does each isolation level handle dirty reads, non-repeatable reads, and phantom reads?"
+    },
+    {
+      "num": 25,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "Can two transactions running at the same isolation level produce different results?"
+    },
+    {
+      "num": 26,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "How does InnoDB implement REPEATABLE READ differently from READ COMMITTED?"
+    },
+    {
+      "num": 27,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "What is the difference between consistent reads and locking reads?"
+    },
+    {
+      "num": 28,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "How does isolation level selection affect row-level locking in MySQL?"
+    },
+    {
+      "num": 29,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "How would you choose an appropriate isolation level for a banking application?"
+    },
+    {
+      "num": 30,
+      "section": "29.1 Isolation Level Basics (1\u201330)",
+      "title": "How would you troubleshoot unexpected results caused by an incorrect transaction isolation level?"
+    },
+    {
+      "num": 31,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "What are concurrency problems in database transactions?"
+    },
+    {
+      "num": 32,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "What is a dirty read?"
+    },
+    {
+      "num": 33,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "How does a dirty read occur between two concurrent transactions?"
+    },
+    {
+      "num": 34,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "What is a non-repeatable read?"
+    },
+    {
+      "num": 35,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "How does a non-repeatable read occur?"
+    },
+    {
+      "num": 36,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "What is a phantom read?"
+    },
+    {
+      "num": 37,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "How does a phantom read differ from a non-repeatable read?"
+    },
+    {
+      "num": 38,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "What is a lost update problem?"
+    },
+    {
+      "num": 39,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "How does a lost update occur when two users update the same record?"
+    },
+    {
+      "num": 40,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "What is read consistency in database transactions?"
+    },
+    {
+      "num": 41,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "Which isolation levels allow dirty reads?"
+    },
+    {
+      "num": 42,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "Which isolation levels prevent non-repeatable reads?"
+    },
+    {
+      "num": 43,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "Which isolation levels prevent phantom reads according to the SQL standard?"
+    },
+    {
+      "num": 44,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "How does READ COMMITTED prevent dirty reads?"
+    },
+    {
+      "num": 45,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "How does REPEATABLE READ prevent non-repeatable reads?"
+    },
+    {
+      "num": 46,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "How does SERIALIZABLE isolation prevent concurrency problems?"
+    },
+    {
+      "num": 47,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "What is write skew in database transactions?"
+    },
+    {
+      "num": 48,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "How does write skew differ from a lost update?"
+    },
+    {
+      "num": 49,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "Can write skew occur under snapshot isolation?"
+    },
+    {
+      "num": 50,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "How can two transactions read the same data and still produce inconsistent results?"
+    },
+    {
+      "num": 51,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "What is the difference between pessimistic locking and optimistic concurrency control?"
+    },
+    {
+      "num": 52,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "How does `SELECT ... FOR UPDATE` help prevent lost updates?"
+    },
+    {
+      "num": 53,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "How can version columns be used to prevent concurrent update conflicts?"
+    },
+    {
+      "num": 54,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "What is the difference between blocking and non-blocking reads?"
+    },
+    {
+      "num": 55,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "How does MySQL handle concurrent SELECT and UPDATE operations?"
+    },
+    {
+      "num": 56,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "How would you reproduce a dirty read using two concurrent MySQL sessions?"
+    },
+    {
+      "num": 57,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "How would you demonstrate a non-repeatable read using two transactions?"
+    },
+    {
+      "num": 58,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "How would you reproduce a phantom read using two concurrent transactions?"
+    },
+    {
+      "num": 59,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "How would you demonstrate a lost update problem using two concurrent transactions?"
+    },
+    {
+      "num": 60,
+      "section": "29.2 Concurrency Problems (31\u201360)",
+      "title": "How would you prevent lost updates and write skew in a high-concurrency application?"
+    },
+    {
+      "num": 61,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "What is Multi-Version Concurrency Control (MVCC)?"
+    },
+    {
+      "num": 62,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "Why is MVCC used in relational databases?"
+    },
+    {
+      "num": 63,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "How does MVCC improve database concurrency?"
+    },
+    {
+      "num": 64,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "How does MVCC allow readers and writers to work simultaneously?"
+    },
+    {
+      "num": 65,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "What is a row version in MVCC?"
+    },
+    {
+      "num": 66,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "What is a read view in InnoDB?"
+    },
+    {
+      "num": 67,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "What is a consistent read in MySQL?"
+    },
+    {
+      "num": 68,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "What is a snapshot read?"
+    },
+    {
+      "num": 69,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "What is the relationship between MVCC and transaction isolation?"
+    },
+    {
+      "num": 70,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "Which MySQL storage engine supports MVCC?"
+    },
+    {
+      "num": 71,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "How does InnoDB implement MVCC internally?"
+    },
+    {
+      "num": 72,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "What is the role of undo logs in MVCC?"
+    },
+    {
+      "num": 73,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "How does InnoDB use undo logs to maintain previous versions of rows?"
+    },
+    {
+      "num": 74,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "What is the difference between redo logs and undo logs?"
+    },
+    {
+      "num": 75,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "How does InnoDB determine which row version a transaction should read?"
+    },
+    {
+      "num": 76,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "What is a transaction ID in InnoDB?"
+    },
+    {
+      "num": 77,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "What are `DB_TRX_ID` and `DB_ROLL_PTR` in InnoDB?"
+    },
+    {
+      "num": 78,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "How does a read view determine which transactions are visible to a query?"
+    },
+    {
+      "num": 79,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "What is the difference between a consistent read and a current read?"
+    },
+    {
+      "num": 80,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "How does MVCC work under the REPEATABLE READ isolation level?"
+    },
+    {
+      "num": 81,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "How does MVCC work under the READ COMMITTED isolation level?"
+    },
+    {
+      "num": 82,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "What is the difference between statement-level snapshots and transaction-level snapshots?"
+    },
+    {
+      "num": 83,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "When is a read view created in MySQL under REPEATABLE READ?"
+    },
+    {
+      "num": 84,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "When is a read view created under READ COMMITTED?"
+    },
+    {
+      "num": 85,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "Why do ordinary SELECT statements generally not block UPDATE statements in InnoDB?"
+    },
+    {
+      "num": 86,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "What is snapshot isolation, and how does it relate to MVCC?"
+    },
+    {
+      "num": 87,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "What is the difference between snapshot isolation and serializable isolation?"
+    },
+    {
+      "num": 88,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "How does InnoDB handle consistent reads when another transaction modifies the same row?"
+    },
+    {
+      "num": 89,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "What happens when a transaction reads a row that has been updated but not committed by another transaction?"
+    },
+    {
+      "num": 90,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "How does InnoDB reconstruct an older row version using undo logs?"
+    },
+    {
+      "num": 91,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "What is an undo log chain, and how does InnoDB use it?"
+    },
+    {
+      "num": 92,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "What is a history list in InnoDB?"
+    },
+    {
+      "num": 93,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "What is purge in InnoDB, and why is it important for MVCC?"
+    },
+    {
+      "num": 94,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "How do long-running transactions affect undo log retention and purge operations?"
+    },
+    {
+      "num": 95,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "What is a long-running read view, and how can it impact database performance?"
+    },
+    {
+      "num": 96,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "Why can MVCC increase storage requirements in a high-update database?"
+    },
+    {
+      "num": 97,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "How does InnoDB handle a transaction that performs a locking read after a consistent read?"
+    },
+    {
+      "num": 98,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "How would you troubleshoot performance issues caused by long-running transactions and MVCC?"
+    },
+    {
+      "num": 99,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "How would you explain the relationship between MVCC, undo logs, read views, and transaction isolation using a practical example?"
+    },
+    {
+      "num": 100,
+      "section": "29.3 Multi-Version Concurrency Control (MVCC) (61\u2013100)",
+      "title": "Design a high-concurrency banking application using MySQL InnoDB that handles simultaneous transactions, prevents lost updates, maintains consistent reads, manages transaction isolation, and uses MVCC efficiently."
+    },
+    {
+      "num": 1,
+      "section": "Recommended Preparation Order",
+      "title": "Questions 1\u201310: Understand the four transaction isolation levels."
+    },
+    {
+      "num": 2,
+      "section": "Recommended Preparation Order",
+      "title": "Questions 11\u201330: Practice changing isolation levels and understanding MySQL behavior."
+    },
+    {
+      "num": 3,
+      "section": "Recommended Preparation Order",
+      "title": "Questions 31\u201345: Master dirty reads, non-repeatable reads, phantom reads, and lost updates."
+    },
+    {
+      "num": 4,
+      "section": "Recommended Preparation Order",
+      "title": "Questions 46\u201360: Understand write skew, locking, and concurrency control."
+    },
+    {
+      "num": 5,
+      "section": "Recommended Preparation Order",
+      "title": "Questions 61\u201385: Learn MVCC, read views, consistent reads, and undo logs."
+    },
+    {
+      "num": 6,
+      "section": "Recommended Preparation Order",
+      "title": "Questions 86\u2013100: Prepare for advanced InnoDB internals, snapshot isolation, purge, and performance optimization."
+    }
+  ],
+  "30. MySQL Stored Procedures.md": [
+    {
+      "num": 1,
+      "section": "30.1 Stored Procedure Basics (Questions 1\u201320)",
+      "title": "What is a stored procedure in MySQL?"
+    },
+    {
+      "num": 2,
+      "section": "30.1 Stored Procedure Basics (Questions 1\u201320)",
+      "title": "Why do we use stored procedures in database applications?"
+    },
+    {
+      "num": 3,
+      "section": "30.1 Stored Procedure Basics (Questions 1\u201320)",
+      "title": "What are the advantages and disadvantages of stored procedures?"
+    },
+    {
+      "num": 4,
+      "section": "30.1 Stored Procedure Basics (Questions 1\u201320)",
+      "title": "What is the difference between a stored procedure and a SQL query?"
+    },
+    {
+      "num": 5,
+      "section": "30.1 Stored Procedure Basics (Questions 1\u201320)",
+      "title": "What is the difference between a stored procedure and a stored function?"
+    },
+    {
+      "num": 6,
+      "section": "30.1 Stored Procedure Basics (Questions 1\u201320)",
+      "title": "What is the syntax for creating a stored procedure using `CREATE PROCEDURE`?"
+    },
+    {
+      "num": 7,
+      "section": "30.1 Stored Procedure Basics (Questions 1\u201320)",
+      "title": "How do you execute a stored procedure using the `CALL` statement?"
+    },
+    {
+      "num": 8,
+      "section": "30.1 Stored Procedure Basics (Questions 1\u201320)",
+      "title": "How do you delete an existing stored procedure using `DROP PROCEDURE`?"
+    },
+    {
+      "num": 9,
+      "section": "30.1 Stored Procedure Basics (Questions 1\u201320)",
+      "title": "What happens if you try to create a stored procedure that already exists?"
+    },
+    {
+      "num": 10,
+      "section": "30.1 Stored Procedure Basics (Questions 1\u201320)",
+      "title": "What is the purpose of the `IF NOT EXISTS` clause in `CREATE PROCEDURE`?"
+    },
+    {
+      "num": 11,
+      "section": "30.1 Stored Procedure Basics (Questions 1\u201320)",
+      "title": "What is the general syntax and structure of a MySQL stored procedure?"
+    },
+    {
+      "num": 12,
+      "section": "30.1 Stored Procedure Basics (Questions 1\u201320)",
+      "title": "What is the purpose of the `DELIMITER` command in MySQL?"
+    },
+    {
+      "num": 13,
+      "section": "30.1 Stored Procedure Basics (Questions 1\u201320)",
+      "title": "Why do we change the delimiter while creating stored procedures?"
+    },
+    {
+      "num": 14,
+      "section": "30.1 Stored Procedure Basics (Questions 1\u201320)",
+      "title": "Is `DELIMITER` a SQL statement or a MySQL client command?"
+    },
+    {
+      "num": 15,
+      "section": "30.1 Stored Procedure Basics (Questions 1\u201320)",
+      "title": "Can a stored procedure contain multiple SQL statements?"
+    },
+    {
+      "num": 16,
+      "section": "30.1 Stored Procedure Basics (Questions 1\u201320)",
+      "title": "Can one stored procedure call another stored procedure?"
+    },
+    {
+      "num": 17,
+      "section": "30.1 Stored Procedure Basics (Questions 1\u201320)",
+      "title": "How do you view the definition of an existing stored procedure?"
+    },
+    {
+      "num": 18,
+      "section": "30.1 Stored Procedure Basics (Questions 1\u201320)",
+      "title": "How do you list all stored procedures available in a database?"
+    },
+    {
+      "num": 19,
+      "section": "30.1 Stored Procedure Basics (Questions 1\u201320)",
+      "title": "What is the difference between `DROP PROCEDURE` and `CREATE OR REPLACE PROCEDURE`?"
+    },
+    {
+      "num": 20,
+      "section": "30.1 Stored Procedure Basics (Questions 1\u201320)",
+      "title": "Can a stored procedure return a result set using a SELECT statement?"
+    },
+    {
+      "num": 21,
+      "section": "30.2 Procedure Parameters (Questions 21\u201340)",
+      "title": "What are parameters in MySQL stored procedures?"
+    },
+    {
+      "num": 22,
+      "section": "30.2 Procedure Parameters (Questions 21\u201340)",
+      "title": "What are the different types of parameters supported by MySQL stored procedures?"
+    },
+    {
+      "num": 23,
+      "section": "30.2 Procedure Parameters (Questions 21\u201340)",
+      "title": "What is an IN parameter in a stored procedure?"
+    },
+    {
+      "num": 24,
+      "section": "30.2 Procedure Parameters (Questions 21\u201340)",
+      "title": "What is an OUT parameter in a stored procedure?"
+    },
+    {
+      "num": 25,
+      "section": "30.2 Procedure Parameters (Questions 21\u201340)",
+      "title": "What is an INOUT parameter in a stored procedure?"
+    },
+    {
+      "num": 26,
+      "section": "30.2 Procedure Parameters (Questions 21\u201340)",
+      "title": "What is the difference between IN, OUT, and INOUT parameters?"
+    },
+    {
+      "num": 27,
+      "section": "30.2 Procedure Parameters (Questions 21\u201340)",
+      "title": "How do you pass values to an IN parameter when calling a procedure?"
+    },
+    {
+      "num": 28,
+      "section": "30.2 Procedure Parameters (Questions 21\u201340)",
+      "title": "How do you retrieve a value from an OUT parameter?"
+    },
+    {
+      "num": 29,
+      "section": "30.2 Procedure Parameters (Questions 21\u201340)",
+      "title": "How do you pass and retrieve values using an INOUT parameter?"
+    },
+    {
+      "num": 30,
+      "section": "30.2 Procedure Parameters (Questions 21\u201340)",
+      "title": "Can a stored procedure have multiple IN parameters?"
+    },
+    {
+      "num": 31,
+      "section": "30.2 Procedure Parameters (Questions 21\u201340)",
+      "title": "Can a stored procedure have multiple OUT parameters?"
+    },
+    {
+      "num": 32,
+      "section": "30.2 Procedure Parameters (Questions 21\u201340)",
+      "title": "Can a stored procedure contain a combination of IN, OUT, and INOUT parameters?"
+    },
+    {
+      "num": 33,
+      "section": "30.2 Procedure Parameters (Questions 21\u201340)",
+      "title": "What happens when you do not pass the required arguments while calling a stored procedure?"
+    },
+    {
+      "num": 34,
+      "section": "30.2 Procedure Parameters (Questions 21\u201340)",
+      "title": "Can you pass user-defined variables as OUT parameters?"
+    },
+    {
+      "num": 35,
+      "section": "30.2 Procedure Parameters (Questions 21\u201340)",
+      "title": "What is the difference between returning values through OUT parameters and returning a result set?"
+    },
+    {
+      "num": 36,
+      "section": "30.2 Procedure Parameters (Questions 21\u201340)",
+      "title": "How do you calculate an employee's annual salary using IN and OUT parameters?"
+    },
+    {
+      "num": 37,
+      "section": "30.2 Procedure Parameters (Questions 21\u201340)",
+      "title": "How do you create a stored procedure that accepts two numbers and returns their sum?"
+    },
+    {
+      "num": 38,
+      "section": "30.2 Procedure Parameters (Questions 21\u201340)",
+      "title": "How do you create a stored procedure that accepts an employee ID and returns the employee's name and salary?"
+    },
+    {
+      "num": 39,
+      "section": "30.2 Procedure Parameters (Questions 21\u201340)",
+      "title": "Can stored procedure parameters have default values in MySQL?"
+    },
+    {
+      "num": 40,
+      "section": "30.2 Procedure Parameters (Questions 21\u201340)",
+      "title": "How do you handle NULL values passed to stored procedure parameters?"
+    },
+    {
+      "num": 41,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "What is the purpose of the IF statement in a MySQL stored procedure?"
+    },
+    {
+      "num": 42,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "What is the syntax of the IF...THEN...END IF statement?"
+    },
+    {
+      "num": 43,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "What is the difference between IF and IF...ELSE?"
+    },
+    {
+      "num": 44,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "What is the purpose of ELSEIF in a stored procedure?"
+    },
+    {
+      "num": 45,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "Can you use multiple ELSEIF conditions in a stored procedure?"
+    },
+    {
+      "num": 46,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "What is the CASE statement in MySQL stored procedures?"
+    },
+    {
+      "num": 47,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "What is the difference between the IF statement and CASE statement?"
+    },
+    {
+      "num": 48,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "How do you write a stored procedure to check whether a number is positive, negative, or zero?"
+    },
+    {
+      "num": 49,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "How do you write a stored procedure to classify employees based on salary ranges?"
+    },
+    {
+      "num": 50,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "Can you use nested IF statements inside a stored procedure?"
+    },
+    {
+      "num": 51,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "What are loops in MySQL stored procedures?"
+    },
+    {
+      "num": 52,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "What is a WHILE loop in MySQL?"
+    },
+    {
+      "num": 53,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "What is the syntax of a WHILE loop in a stored procedure?"
+    },
+    {
+      "num": 54,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "What is a REPEAT loop in MySQL?"
+    },
+    {
+      "num": 55,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "What is the difference between WHILE and REPEAT loops?"
+    },
+    {
+      "num": 56,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "What is the LOOP statement in MySQL stored procedures?"
+    },
+    {
+      "num": 57,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "What is the difference between LOOP and WHILE?"
+    },
+    {
+      "num": 58,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "What is the purpose of the LEAVE statement?"
+    },
+    {
+      "num": 59,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "What is the purpose of the ITERATE statement?"
+    },
+    {
+      "num": 60,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "What is the difference between LEAVE and ITERATE?"
+    },
+    {
+      "num": 61,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "How do you assign labels to loops in MySQL stored procedures?"
+    },
+    {
+      "num": 62,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "How do you exit a loop when a particular condition is satisfied?"
+    },
+    {
+      "num": 63,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "How do you skip the current iteration and continue with the next iteration?"
+    },
+    {
+      "num": 64,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "How do you write a stored procedure to print numbers from 1 to 10 using a WHILE loop?"
+    },
+    {
+      "num": 65,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "How do you calculate the factorial of a number using a stored procedure?"
+    },
+    {
+      "num": 66,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "How do you generate the multiplication table of a given number using a loop?"
+    },
+    {
+      "num": 67,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "What is the purpose of BEGIN and END blocks in stored procedures?"
+    },
+    {
+      "num": 68,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "Can you use nested BEGIN...END blocks inside a stored procedure?"
+    },
+    {
+      "num": 69,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "Can you declare variables inside a nested BEGIN...END block?"
+    },
+    {
+      "num": 70,
+      "section": "30.3 Procedure Control Flow (Questions 41\u201370)",
+      "title": "What happens when an infinite loop occurs inside a stored procedure?"
+    },
+    {
+      "num": 71,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "What are local variables in MySQL stored procedures?"
+    },
+    {
+      "num": 72,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "How do you declare local variables using the DECLARE statement?"
+    },
+    {
+      "num": 73,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "What is the difference between DECLARE and SET?"
+    },
+    {
+      "num": 74,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "How do you assign values to local variables using SET?"
+    },
+    {
+      "num": 75,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "How do you retrieve query results into variables using SELECT ... INTO?"
+    },
+    {
+      "num": 76,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "What is the difference between SELECT ... INTO and SET in stored procedures?"
+    },
+    {
+      "num": 77,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "What happens when SELECT ... INTO returns multiple rows?"
+    },
+    {
+      "num": 78,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "What happens when SELECT ... INTO returns no rows?"
+    },
+    {
+      "num": 79,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "What is the scope and lifetime of a local variable in a stored procedure?"
+    },
+    {
+      "num": 80,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "What is a cursor in MySQL stored procedures?"
+    },
+    {
+      "num": 81,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "Why do we use cursors in stored procedures?"
+    },
+    {
+      "num": 82,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "What is the difference between a cursor and a regular SELECT statement?"
+    },
+    {
+      "num": 83,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "What are the different steps involved in working with a cursor?"
+    },
+    {
+      "num": 84,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "How do you declare a cursor using DECLARE CURSOR?"
+    },
+    {
+      "num": 85,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "What is the purpose of the OPEN statement in cursor processing?"
+    },
+    {
+      "num": 86,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "What is the purpose of the FETCH statement?"
+    },
+    {
+      "num": 87,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "What is the purpose of the CLOSE statement?"
+    },
+    {
+      "num": 88,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "What is a NOT FOUND handler in MySQL?"
+    },
+    {
+      "num": 89,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "How do you use a NOT FOUND handler to detect the end of cursor records?"
+    },
+    {
+      "num": 90,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "What is the difference between a cursor and a WHILE loop?"
+    },
+    {
+      "num": 91,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "How do you manage transactions inside a stored procedure using START TRANSACTION, COMMIT, and ROLLBACK?"
+    },
+    {
+      "num": 92,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "What happens when an error occurs inside a stored procedure that manages a transaction?"
+    },
+    {
+      "num": 93,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "What is an EXIT handler in MySQL stored procedures?"
+    },
+    {
+      "num": 94,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "What is the difference between CONTINUE and EXIT handlers?"
+    },
+    {
+      "num": 95,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "What is dynamic SQL in MySQL stored procedures?"
+    },
+    {
+      "num": 96,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "How do you execute dynamic SQL using PREPARE, EXECUTE, and DEALLOCATE PREPARE?"
+    },
+    {
+      "num": 97,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "What are the advantages and disadvantages of using dynamic SQL inside stored procedures?"
+    },
+    {
+      "num": 98,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "How do you prevent SQL injection when using dynamic SQL inside stored procedures?"
+    },
+    {
+      "num": 99,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "What are the best practices for designing, developing, and maintaining MySQL stored procedures?"
+    },
+    {
+      "num": 100,
+      "section": "30.4 Advanced Stored Procedures and Cursors (Questions 71\u2013100)",
+      "title": "How would you design a stored procedure for processing employee salary updates, including validation, transaction management, error handling, and rollback?"
+    },
+    {
+      "num": 1,
+      "section": "Important MySQL syntax to practice",
+      "title": "Creating and calling a procedure"
+    },
+    {
+      "num": 2,
+      "section": "Important MySQL syntax to practice",
+      "title": "Using IN and OUT parameters"
+    },
+    {
+      "num": 3,
+      "section": "Important MySQL syntax to practice",
+      "title": "Using IF...ELSE"
+    },
+    {
+      "num": 4,
+      "section": "Important MySQL syntax to practice",
+      "title": "Using a WHILE loop"
+    },
+    {
+      "num": 5,
+      "section": "Important MySQL syntax to practice",
+      "title": "Using a cursor"
+    },
+    {
+      "num": 1,
+      "section": "Recommended interview preparation order",
+      "title": "Beginner: CREATE PROCEDURE, CALL, DROP PROCEDURE, DELIMITER."
+    },
+    {
+      "num": 2,
+      "section": "Recommended interview preparation order",
+      "title": "Intermediate: IN, OUT, INOUT parameters, IF, CASE, WHILE, REPEAT."
+    },
+    {
+      "num": 3,
+      "section": "Recommended interview preparation order",
+      "title": "Advanced: Local variables, SELECT INTO, cursors, and handlers."
+    },
+    {
+      "num": 4,
+      "section": "Recommended interview preparation order",
+      "title": "Expert: Transaction management, dynamic SQL, prepared statements, and error handling."
+    },
+    {
+      "num": 5,
+      "section": "Recommended interview preparation order",
+      "title": "Practical: Employee salary processing, payroll calculations, bulk updates, and transaction rollback scenarios."
+    }
+  ],
+  "31. MySQL Stored Functions.md": [
+    {
+      "num": 1,
+      "section": "31.1 Function Basics (Questions 1\u201325)",
+      "title": "What is a stored function in MySQL?"
+    },
+    {
+      "num": 2,
+      "section": "31.1 Function Basics (Questions 1\u201325)",
+      "title": "What are the advantages of using stored functions in MySQL?"
+    },
+    {
+      "num": 3,
+      "section": "31.1 Function Basics (Questions 1\u201325)",
+      "title": "What is the basic syntax for creating a stored function?"
+    },
+    {
+      "num": 4,
+      "section": "31.1 Function Basics (Questions 1\u201325)",
+      "title": "How do you create a stored function using `CREATE FUNCTION`?"
+    },
+    {
+      "num": 5,
+      "section": "31.1 Function Basics (Questions 1\u201325)",
+      "title": "What is the purpose of the `RETURNS` keyword in a stored function?"
+    },
+    {
+      "num": 6,
+      "section": "31.1 Function Basics (Questions 1\u201325)",
+      "title": "What is the purpose of the `RETURN` statement?"
+    },
+    {
+      "num": 7,
+      "section": "31.1 Function Basics (Questions 1\u201325)",
+      "title": "Can a MySQL stored function return multiple values?"
+    },
+    {
+      "num": 8,
+      "section": "31.1 Function Basics (Questions 1\u201325)",
+      "title": "What is the difference between `RETURN` and `SELECT` inside a stored function?"
+    },
+    {
+      "num": 9,
+      "section": "31.1 Function Basics (Questions 1\u201325)",
+      "title": "How do you delete a stored function using `DROP FUNCTION`?"
+    },
+    {
+      "num": 10,
+      "section": "31.1 Function Basics (Questions 1\u201325)",
+      "title": "How do you check whether a stored function exists in MySQL?"
+    },
+    {
+      "num": 11,
+      "section": "31.1 Function Basics (Questions 1\u201325)",
+      "title": "What are function parameters in MySQL?"
+    },
+    {
+      "num": 12,
+      "section": "31.1 Function Basics (Questions 1\u201325)",
+      "title": "Can a stored function have multiple parameters?"
+    },
+    {
+      "num": 13,
+      "section": "31.1 Function Basics (Questions 1\u201325)",
+      "title": "Can a stored function have zero parameters?"
+    },
+    {
+      "num": 14,
+      "section": "31.1 Function Basics (Questions 1\u201325)",
+      "title": "What are the different data types supported as function return types?"
+    },
+    {
+      "num": 15,
+      "section": "31.1 Function Basics (Questions 1\u201325)",
+      "title": "What happens if a stored function does not return a value?"
+    },
+    {
+      "num": 16,
+      "section": "31.1 Function Basics (Questions 1\u201325)",
+      "title": "What is a deterministic function in MySQL?"
+    },
+    {
+      "num": 17,
+      "section": "31.1 Function Basics (Questions 1\u201325)",
+      "title": "What is the purpose of the `DETERMINISTIC` keyword?"
+    },
+    {
+      "num": 18,
+      "section": "31.1 Function Basics (Questions 1\u201325)",
+      "title": "What is the difference between deterministic and non-deterministic functions?"
+    },
+    {
+      "num": 19,
+      "section": "31.1 Function Basics (Questions 1\u201325)",
+      "title": "What does the `NOT DETERMINISTIC` characteristic mean?"
+    },
+    {
+      "num": 20,
+      "section": "31.1 Function Basics (Questions 1\u201325)",
+      "title": "What is the purpose of the `NO SQL` characteristic?"
+    },
+    {
+      "num": 21,
+      "section": "31.1 Function Basics (Questions 1\u201325)",
+      "title": "What does `READS SQL DATA` mean in a stored function?"
+    },
+    {
+      "num": 22,
+      "section": "31.1 Function Basics (Questions 1\u201325)",
+      "title": "What is the difference between `NO SQL` and `READS SQL DATA`?"
+    },
+    {
+      "num": 23,
+      "section": "31.1 Function Basics (Questions 1\u201325)",
+      "title": "What are the characteristics of a MySQL stored function?"
+    },
+    {
+      "num": 24,
+      "section": "31.1 Function Basics (Questions 1\u201325)",
+      "title": "Is it mandatory to specify function characteristics when creating a stored function?"
+    },
+    {
+      "num": 25,
+      "section": "31.1 Function Basics (Questions 1\u201325)",
+      "title": "What is the difference between a built-in function and a user-defined stored function?"
+    },
+    {
+      "num": 26,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "How do you declare variables inside a MySQL stored function?"
+    },
+    {
+      "num": 27,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "What is the purpose of the `DECLARE` statement?"
+    },
+    {
+      "num": 28,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "Where should variables be declared inside a stored function?"
+    },
+    {
+      "num": 29,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "Can you declare multiple variables inside a stored function?"
+    },
+    {
+      "num": 30,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "What is the difference between local variables and session variables?"
+    },
+    {
+      "num": 31,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "How do you assign values to variables inside a stored function?"
+    },
+    {
+      "num": 32,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "What is the difference between `SET` and `SELECT INTO` when assigning values?"
+    },
+    {
+      "num": 33,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "How do you use the `IF...THEN...ELSE` statement inside a stored function?"
+    },
+    {
+      "num": 34,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "What is the difference between `IF` and `CASE` statements?"
+    },
+    {
+      "num": 35,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "How do you implement multiple conditions using `ELSEIF`?"
+    },
+    {
+      "num": 36,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "How do you use the `CASE` statement inside a stored function?"
+    },
+    {
+      "num": 37,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "What is the purpose of the `WHILE` loop in a stored function?"
+    },
+    {
+      "num": 38,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "How do you implement a `REPEAT` loop inside a stored function?"
+    },
+    {
+      "num": 39,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "What is the difference between `WHILE` and `REPEAT` loops?"
+    },
+    {
+      "num": 40,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "How do you implement a `LOOP` statement inside a stored function?"
+    },
+    {
+      "num": 41,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "What is the purpose of `LEAVE` and `ITERATE` statements?"
+    },
+    {
+      "num": 42,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "How do you calculate the factorial of a number using a stored function?"
+    },
+    {
+      "num": 43,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "How do you create a function to calculate the square of a number?"
+    },
+    {
+      "num": 44,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "How do you create a function to calculate the total price after applying a discount?"
+    },
+    {
+      "num": 45,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "How do you create a function to calculate employee bonuses based on salary?"
+    },
+    {
+      "num": 46,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "How do you create a function to calculate the age of a person from their date of birth?"
+    },
+    {
+      "num": 47,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "How do you create a function to check whether a number is even or odd?"
+    },
+    {
+      "num": 48,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "How do you create a function to check whether a number is prime?"
+    },
+    {
+      "num": 49,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "How do you create a function to reverse a given string?"
+    },
+    {
+      "num": 50,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "How do you create a function to count the number of vowels in a string?"
+    },
+    {
+      "num": 51,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "How do you create a function to find the maximum of two numbers?"
+    },
+    {
+      "num": 52,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "How do you create a function to calculate the average of three numbers?"
+    },
+    {
+      "num": 53,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "How do you pass arguments to a stored function?"
+    },
+    {
+      "num": 54,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "How do you call a stored function using the `SELECT` statement?"
+    },
+    {
+      "num": 55,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "Can you use a stored function directly inside a `SELECT` query?"
+    },
+    {
+      "num": 56,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "Can you use a stored function inside a `WHERE` clause?"
+    },
+    {
+      "num": 57,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "Can you use a stored function inside an `ORDER BY` clause?"
+    },
+    {
+      "num": 58,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "Can you use a stored function inside an `INSERT` statement?"
+    },
+    {
+      "num": 59,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "Can you use a stored function inside an `UPDATE` statement?"
+    },
+    {
+      "num": 60,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "How do you retrieve data from a table inside a stored function?"
+    },
+    {
+      "num": 61,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "How do you use `SELECT INTO` inside a stored function?"
+    },
+    {
+      "num": 62,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "Can a stored function execute SQL queries?"
+    },
+    {
+      "num": 63,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "Can a stored function access multiple tables?"
+    },
+    {
+      "num": 64,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "How do you handle situations where a query inside a stored function returns no rows?"
+    },
+    {
+      "num": 65,
+      "section": "31.2 Function Implementation (Questions 26\u201365)",
+      "title": "How do you handle SQL errors inside a stored function using exception handlers?"
+    },
+    {
+      "num": 66,
+      "section": "31.3 Procedures vs Functions (Questions 66\u201385)",
+      "title": "What is the difference between a stored procedure and a stored function in MySQL?"
+    },
+    {
+      "num": 67,
+      "section": "31.3 Procedures vs Functions (Questions 66\u201385)",
+      "title": "What are the main advantages of stored functions over stored procedures?"
+    },
+    {
+      "num": 68,
+      "section": "31.3 Procedures vs Functions (Questions 66\u201385)",
+      "title": "What are the main advantages of stored procedures over stored functions?"
+    },
+    {
+      "num": 69,
+      "section": "31.3 Procedures vs Functions (Questions 66\u201385)",
+      "title": "What is the difference between the `CREATE PROCEDURE` and `CREATE FUNCTION` statements?"
+    },
+    {
+      "num": 70,
+      "section": "31.3 Procedures vs Functions (Questions 66\u201385)",
+      "title": "What is the difference between `CALL` and `SELECT` when executing stored routines?"
+    },
+    {
+      "num": 71,
+      "section": "31.3 Procedures vs Functions (Questions 66\u201385)",
+      "title": "Why can a stored function be used inside a SQL query while a stored procedure cannot?"
+    },
+    {
+      "num": 72,
+      "section": "31.3 Procedures vs Functions (Questions 66\u201385)",
+      "title": "What is the difference between `IN`, `OUT`, and `INOUT` parameters in stored procedures?"
+    },
+    {
+      "num": 73,
+      "section": "31.3 Procedures vs Functions (Questions 66\u201385)",
+      "title": "Which parameter modes are supported by MySQL stored functions?"
+    },
+    {
+      "num": 74,
+      "section": "31.3 Procedures vs Functions (Questions 66\u201385)",
+      "title": "Can a stored function modify the value of its input parameters?"
+    },
+    {
+      "num": 75,
+      "section": "31.3 Procedures vs Functions (Questions 66\u201385)",
+      "title": "How does a stored function return a value compared to a stored procedure?"
+    },
+    {
+      "num": 76,
+      "section": "31.3 Procedures vs Functions (Questions 66\u201385)",
+      "title": "Can a stored procedure return multiple result sets?"
+    },
+    {
+      "num": 77,
+      "section": "31.3 Procedures vs Functions (Questions 66\u201385)",
+      "title": "Can a stored function return a result set?"
+    },
+    {
+      "num": 78,
+      "section": "31.3 Procedures vs Functions (Questions 66\u201385)",
+      "title": "Can a stored function call another stored function?"
+    },
+    {
+      "num": 79,
+      "section": "31.3 Procedures vs Functions (Questions 66\u201385)",
+      "title": "Can a stored procedure call a stored function?"
+    },
+    {
+      "num": 80,
+      "section": "31.3 Procedures vs Functions (Questions 66\u201385)",
+      "title": "Can a stored function call a stored procedure?"
+    },
+    {
+      "num": 81,
+      "section": "31.3 Procedures vs Functions (Questions 66\u201385)",
+      "title": "Can a stored function be called from another SQL statement?"
+    },
+    {
+      "num": 82,
+      "section": "31.3 Procedures vs Functions (Questions 66\u201385)",
+      "title": "Can a stored function be used in a JOIN condition?"
+    },
+    {
+      "num": 83,
+      "section": "31.3 Procedures vs Functions (Questions 66\u201385)",
+      "title": "What are the restrictions on executing SQL statements inside stored functions?"
+    },
+    {
+      "num": 84,
+      "section": "31.3 Procedures vs Functions (Questions 66\u201385)",
+      "title": "What is the difference between transaction management in stored procedures and stored functions?"
+    },
+    {
+      "num": 85,
+      "section": "31.3 Procedures vs Functions (Questions 66\u201385)",
+      "title": "When should you use a stored procedure instead of a stored function?"
+    },
+    {
+      "num": 86,
+      "section": "31.4 Advanced Concepts and Performance (Questions 86\u2013100)",
+      "title": "What are the performance considerations when using stored functions in MySQL?"
+    },
+    {
+      "num": 87,
+      "section": "31.4 Advanced Concepts and Performance (Questions 86\u2013100)",
+      "title": "Why can calling a stored function for every row in a large table cause performance issues?"
+    },
+    {
+      "num": 88,
+      "section": "31.4 Advanced Concepts and Performance (Questions 86\u2013100)",
+      "title": "How can you optimize a stored function that performs multiple SQL queries?"
+    },
+    {
+      "num": 89,
+      "section": "31.4 Advanced Concepts and Performance (Questions 86\u2013100)",
+      "title": "What is the impact of stored functions on query execution time?"
+    },
+    {
+      "num": 90,
+      "section": "31.4 Advanced Concepts and Performance (Questions 86\u2013100)",
+      "title": "Can stored functions prevent MySQL from using indexes efficiently?"
+    },
+    {
+      "num": 91,
+      "section": "31.4 Advanced Concepts and Performance (Questions 86\u2013100)",
+      "title": "What happens when a stored function is used in a `WHERE` clause on an indexed column?"
+    },
+    {
+      "num": 92,
+      "section": "31.4 Advanced Concepts and Performance (Questions 86\u2013100)",
+      "title": "What is the difference between stored functions and expressions in terms of performance?"
+    },
+    {
+      "num": 93,
+      "section": "31.4 Advanced Concepts and Performance (Questions 86\u2013100)",
+      "title": "What are the binary logging restrictions related to stored functions?"
+    },
+    {
+      "num": 94,
+      "section": "31.4 Advanced Concepts and Performance (Questions 86\u2013100)",
+      "title": "Why does MySQL sometimes require `DETERMINISTIC`, `NO SQL`, or `READS SQL DATA` when creating a stored function?"
+    },
+    {
+      "num": 95,
+      "section": "31.4 Advanced Concepts and Performance (Questions 86\u2013100)",
+      "title": "What is the purpose of the `SQL SECURITY DEFINER` characteristic?"
+    },
+    {
+      "num": 96,
+      "section": "31.4 Advanced Concepts and Performance (Questions 86\u2013100)",
+      "title": "What is the difference between `SQL SECURITY DEFINER` and `SQL SECURITY INVOKER`?"
+    },
+    {
+      "num": 97,
+      "section": "31.4 Advanced Concepts and Performance (Questions 86\u2013100)",
+      "title": "How do privileges affect the execution of stored functions?"
+    },
+    {
+      "num": 98,
+      "section": "31.4 Advanced Concepts and Performance (Questions 86\u2013100)",
+      "title": "How do you debug a MySQL stored function?"
+    },
+    {
+      "num": 99,
+      "section": "31.4 Advanced Concepts and Performance (Questions 86\u2013100)",
+      "title": "What are the common errors developers encounter when creating and executing stored functions?"
+    },
+    {
+      "num": 100,
+      "section": "31.4 Advanced Concepts and Performance (Questions 86\u2013100)",
+      "title": "What are the best practices for designing, implementing, and maintaining MySQL stored functions?"
+    },
+    {
+      "num": 1,
+      "section": "Interview preparation breakdown",
+      "title": "First learn function creation, parameters, and return values."
+    },
+    {
+      "num": 2,
+      "section": "Interview preparation breakdown",
+      "title": "Practice variables, conditions, and loops."
+    },
+    {
+      "num": 3,
+      "section": "Interview preparation breakdown",
+      "title": "Write real-world functions using employee, salary, and customer tables."
+    },
+    {
+      "num": 4,
+      "section": "Interview preparation breakdown",
+      "title": "Understand stored procedures vs stored functions."
+    },
+    {
+      "num": 5,
+      "section": "Interview preparation breakdown",
+      "title": "Prepare performance, security, and advanced interview scenarios."
+    }
+  ],
+  "32. MySQL Triggers and Scheduled Events.md": [
+    {
+      "num": 1,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "What is a trigger in MySQL, and why is it used?"
+    },
+    {
+      "num": 2,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "What is the syntax for creating a trigger using `CREATE TRIGGER`?"
+    },
+    {
+      "num": 3,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "What is the difference between a trigger and a stored procedure?"
+    },
+    {
+      "num": 4,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "What are the different types of triggers available in MySQL?"
+    },
+    {
+      "num": 5,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "What is a `BEFORE INSERT` trigger?"
+    },
+    {
+      "num": 6,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "What is an `AFTER INSERT` trigger?"
+    },
+    {
+      "num": 7,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "What is a `BEFORE UPDATE` trigger?"
+    },
+    {
+      "num": 8,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "What is an `AFTER UPDATE` trigger?"
+    },
+    {
+      "num": 9,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "What is a `BEFORE DELETE` trigger?"
+    },
+    {
+      "num": 10,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "What is an `AFTER DELETE` trigger?"
+    },
+    {
+      "num": 11,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "What are the `OLD` and `NEW` keywords in MySQL triggers?"
+    },
+    {
+      "num": 12,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "What is the difference between `OLD` and `NEW` in a trigger?"
+    },
+    {
+      "num": 13,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "Can we use `OLD` in an INSERT trigger?"
+    },
+    {
+      "num": 14,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "Can we use `NEW` in a DELETE trigger?"
+    },
+    {
+      "num": 15,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "How do you create a trigger that automatically updates a column before inserting a record?"
+    },
+    {
+      "num": 16,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "How do you create a trigger that executes after inserting a record into a table?"
+    },
+    {
+      "num": 17,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "How do you create a trigger that prevents updating a particular column?"
+    },
+    {
+      "num": 18,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "How do you create a trigger that validates data before inserting it?"
+    },
+    {
+      "num": 19,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "How do you drop an existing trigger in MySQL?"
+    },
+    {
+      "num": 20,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "How do you display all triggers available in a database?"
+    },
+    {
+      "num": 21,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "What is the execution order of multiple triggers associated with the same table and event?"
+    },
+    {
+      "num": 22,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "How can you control the execution order of multiple triggers using `FOLLOWS` and `PRECEDES`?"
+    },
+    {
+      "num": 23,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "Can multiple triggers be created for the same table and timing event in MySQL?"
+    },
+    {
+      "num": 24,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "Can a trigger call a stored procedure?"
+    },
+    {
+      "num": 25,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "Can a trigger execute another trigger indirectly?"
+    },
+    {
+      "num": 26,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "Can we use transaction control statements such as `COMMIT` and `ROLLBACK` inside triggers?"
+    },
+    {
+      "num": 27,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "Can a trigger modify the same table that activated it?"
+    },
+    {
+      "num": 28,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "What are the limitations of MySQL triggers?"
+    },
+    {
+      "num": 29,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "What happens if a trigger generates an error during execution?"
+    },
+    {
+      "num": 30,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "Are MySQL triggers executed automatically when data is modified through SQL statements?"
+    },
+    {
+      "num": 31,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "How would you create a trigger to prevent inserting negative values into a salary column?"
+    },
+    {
+      "num": 32,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "How would you create a trigger to prevent an employee's salary from being reduced?"
+    },
+    {
+      "num": 33,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "How would you create a trigger to automatically capitalize employee names before inserting them?"
+    },
+    {
+      "num": 34,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "How would you create a trigger to prevent deleting records from a particular table?"
+    },
+    {
+      "num": 35,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "How would you create a trigger to maintain a running total whenever a transaction is inserted?"
+    },
+    {
+      "num": 36,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "How would you create a trigger to update the `modified_at` column whenever a record is updated?"
+    },
+    {
+      "num": 37,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "How would you create a trigger to copy deleted records into an archive table?"
+    },
+    {
+      "num": 38,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "How would you create a trigger to maintain stock quantities when a new order is inserted?"
+    },
+    {
+      "num": 39,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "What happens when a trigger fails while executing a multi-row INSERT statement?"
+    },
+    {
+      "num": 40,
+      "section": "32.1 Triggers (Questions 1\u201340)",
+      "title": "How would you debug and troubleshoot a trigger that is not executing as expected?"
+    },
+    {
+      "num": 41,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "What is audit logging, and how can triggers be used to implement it?"
+    },
+    {
+      "num": 42,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "How would you create an audit table to track changes made to employee records?"
+    },
+    {
+      "num": 43,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "How can you capture the old and new values of a record using triggers?"
+    },
+    {
+      "num": 44,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "How would you track which user modified a database record?"
+    },
+    {
+      "num": 45,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "How would you create a trigger to maintain a history of deleted records?"
+    },
+    {
+      "num": 46,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "How can triggers be used to automatically maintain `created_at` and `updated_at` columns?"
+    },
+    {
+      "num": 47,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "What is the difference between using triggers and the `ON UPDATE CURRENT_TIMESTAMP` feature?"
+    },
+    {
+      "num": 48,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "How would you automatically update a timestamp whenever an employee's details change?"
+    },
+    {
+      "num": 49,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "How would you prevent users from manually modifying the `created_at` column?"
+    },
+    {
+      "num": 50,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "How can you maintain separate timestamps for record creation and modification?"
+    },
+    {
+      "num": 51,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "How can triggers be used to validate data before inserting records?"
+    },
+    {
+      "num": 52,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "How would you prevent inserting duplicate email addresses using a trigger?"
+    },
+    {
+      "num": 53,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "How would you validate an employee's age before inserting a record?"
+    },
+    {
+      "num": 54,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "How would you prevent inserting an order if the product quantity is zero or negative?"
+    },
+    {
+      "num": 55,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "How can you raise custom errors inside a MySQL trigger using `SIGNAL SQLSTATE`?"
+    },
+    {
+      "num": 56,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "How can triggers maintain derived or calculated values automatically?"
+    },
+    {
+      "num": 57,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "How would you automatically calculate the total order amount when order details are inserted?"
+    },
+    {
+      "num": 58,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "How would you update a customer's total purchase amount whenever a new order is created?"
+    },
+    {
+      "num": 59,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "How can triggers maintain the total number of employees in a department?"
+    },
+    {
+      "num": 60,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "How would you automatically update product stock after an order is placed?"
+    },
+    {
+      "num": 61,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "How can triggers help maintain data consistency between multiple tables?"
+    },
+    {
+      "num": 62,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "How would you use triggers to maintain referential integrity?"
+    },
+    {
+      "num": 63,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "How can triggers track INSERT, UPDATE, and DELETE operations separately?"
+    },
+    {
+      "num": 64,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "How would you implement a soft-delete mechanism using triggers?"
+    },
+    {
+      "num": 65,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "What are the advantages and disadvantages of using triggers for business logic?"
+    },
+    {
+      "num": 66,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "What is the difference between application-level validation and trigger-based validation?"
+    },
+    {
+      "num": 67,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "How can triggers help maintain data integrity when multiple applications access the same database?"
+    },
+    {
+      "num": 68,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "What problems can occur when too many triggers are created in a database?"
+    },
+    {
+      "num": 69,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "How can you prevent recursive trigger-related logic problems?"
+    },
+    {
+      "num": 70,
+      "section": "32.2 Trigger Applications (Questions 41\u201370)",
+      "title": "In what situations should you avoid using triggers?"
+    },
+    {
+      "num": 71,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "What is an event in MySQL?"
+    },
+    {
+      "num": 72,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "What is the MySQL Event Scheduler?"
+    },
+    {
+      "num": 73,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "What is the purpose of the `CREATE EVENT` statement?"
+    },
+    {
+      "num": 74,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "What is the syntax for creating a scheduled event in MySQL?"
+    },
+    {
+      "num": 75,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "What is the difference between a trigger and a scheduled event?"
+    },
+    {
+      "num": 76,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "What is the purpose of the `ON SCHEDULE` clause?"
+    },
+    {
+      "num": 77,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "What is a one-time event in MySQL?"
+    },
+    {
+      "num": 78,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "What is a recurring event in MySQL?"
+    },
+    {
+      "num": 79,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "What is the purpose of the `DO` clause in a MySQL event?"
+    },
+    {
+      "num": 80,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "How do you enable or disable the MySQL Event Scheduler?"
+    },
+    {
+      "num": 81,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "How do you create an event that executes only once at a specific date and time?"
+    },
+    {
+      "num": 82,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "How do you create an event that executes every day?"
+    },
+    {
+      "num": 83,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "How do you create an event that executes every hour?"
+    },
+    {
+      "num": 84,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "How do you create an event that executes every week?"
+    },
+    {
+      "num": 85,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "How do you create an event that executes every month?"
+    },
+    {
+      "num": 86,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "What is the difference between `EVERY` and `AT` in the `ON SCHEDULE` clause?"
+    },
+    {
+      "num": 87,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "How do you modify an existing event using `ALTER EVENT`?"
+    },
+    {
+      "num": 88,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "How do you delete an existing event using `DROP EVENT`?"
+    },
+    {
+      "num": 89,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "How do you display all scheduled events in a database?"
+    },
+    {
+      "num": 90,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "How do you check whether the MySQL Event Scheduler is enabled?"
+    },
+    {
+      "num": 91,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "What is the difference between `ENABLE`, `DISABLE`, and `DISABLE ON SLAVE` event statuses?"
+    },
+    {
+      "num": 92,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "What is the purpose of the `STARTS` and `ENDS` clauses in recurring events?"
+    },
+    {
+      "num": 93,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "What happens when an event execution takes longer than its scheduled interval?"
+    },
+    {
+      "num": 94,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "What happens if the MySQL Event Scheduler is disabled when an event is scheduled to execute?"
+    },
+    {
+      "num": 95,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "How can you handle errors occurring during scheduled event execution?"
+    },
+    {
+      "num": 96,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "How can you create an event to delete records older than 90 days automatically?"
+    },
+    {
+      "num": 97,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "How would you schedule an event to archive inactive employee records every month?"
+    },
+    {
+      "num": 98,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "How would you create a scheduled event to generate daily sales summary reports?"
+    },
+    {
+      "num": 99,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "How can you monitor and troubleshoot scheduled events that are not executing?"
+    },
+    {
+      "num": 100,
+      "section": "32.3 Scheduled Events (Questions 71\u2013100)",
+      "title": "How would you design a scheduled database maintenance system using MySQL Events?"
+    },
+    {
+      "num": 1,
+      "section": "Interview Preparation Breakdown",
+      "title": "Master all six trigger types and `OLD` / `NEW`."
+    },
+    {
+      "num": 2,
+      "section": "Interview Preparation Breakdown",
+      "title": "Practice writing triggers using `CREATE TRIGGER`."
+    },
+    {
+      "num": 3,
+      "section": "Interview Preparation Breakdown",
+      "title": "Understand audit logging and automatic timestamp management."
+    },
+    {
+      "num": 4,
+      "section": "Interview Preparation Breakdown",
+      "title": "Practice real-world trigger scenarios involving employees, orders, and inventory."
+    },
+    {
+      "num": 5,
+      "section": "Interview Preparation Breakdown",
+      "title": "Learn `CREATE EVENT`, `ALTER EVENT`, and `DROP EVENT`."
+    },
+    {
+      "num": 6,
+      "section": "Interview Preparation Breakdown",
+      "title": "Practice one-time and recurring scheduled events."
+    },
+    {
+      "num": 7,
+      "section": "Interview Preparation Breakdown",
+      "title": "Understand Event Scheduler configuration and troubleshooting."
+    }
+  ],
+  "33. Prepared Statements, Dynamic SQL, and Routine Error Handling.md": [
+    {
+      "num": 1,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "What is a prepared statement in MySQL?"
+    },
+    {
+      "num": 2,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "What are the advantages of using prepared statements?"
+    },
+    {
+      "num": 3,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "What is the difference between prepared statements and regular SQL queries?"
+    },
+    {
+      "num": 4,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "What is the purpose of the `PREPARE` statement?"
+    },
+    {
+      "num": 5,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "What is the syntax for creating a prepared statement using `PREPARE`?"
+    },
+    {
+      "num": 6,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "What is the purpose of the `EXECUTE` statement?"
+    },
+    {
+      "num": 7,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "How do you execute a prepared statement in MySQL?"
+    },
+    {
+      "num": 8,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "What is the purpose of `DEALLOCATE PREPARE`?"
+    },
+    {
+      "num": 9,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "Why should you deallocate a prepared statement after execution?"
+    },
+    {
+      "num": 10,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "What are parameter placeholders in prepared statements?"
+    },
+    {
+      "num": 11,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "What is the purpose of the `?` placeholder in MySQL prepared statements?"
+    },
+    {
+      "num": 12,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "How do you pass parameters to a prepared statement using `USING`?"
+    },
+    {
+      "num": 13,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "Can you use multiple placeholders in a prepared statement?"
+    },
+    {
+      "num": 14,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "How do you bind multiple parameters to a prepared statement?"
+    },
+    {
+      "num": 15,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "Can you use prepared statements with `SELECT` queries?"
+    },
+    {
+      "num": 16,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "Can you use prepared statements with `INSERT` statements?"
+    },
+    {
+      "num": 17,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "Can you use prepared statements with `UPDATE` statements?"
+    },
+    {
+      "num": 18,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "Can you use prepared statements with `DELETE` statements?"
+    },
+    {
+      "num": 19,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "Can you reuse the same prepared statement multiple times?"
+    },
+    {
+      "num": 20,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "What happens if you execute a prepared statement without preparing it first?"
+    },
+    {
+      "num": 21,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "Can you prepare a SQL statement using a user-defined variable?"
+    },
+    {
+      "num": 22,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "What is the difference between server-side and client-side prepared statements?"
+    },
+    {
+      "num": 23,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "Can table names and column names be passed using parameter placeholders?"
+    },
+    {
+      "num": 24,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "What happens when the data type of a parameter does not match the expected column type?"
+    },
+    {
+      "num": 25,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "Can prepared statements be used inside MySQL stored procedures?"
+    },
+    {
+      "num": 26,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "Can prepared statements be used inside MySQL stored functions?"
+    },
+    {
+      "num": 27,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "What are the limitations of prepared statements in MySQL?"
+    },
+    {
+      "num": 28,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "How do prepared statements improve query execution efficiency?"
+    },
+    {
+      "num": 29,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "How do prepared statements help prevent SQL injection?"
+    },
+    {
+      "num": 30,
+      "section": "33.1 Prepared Statements (Questions 1\u201330)",
+      "title": "What are the best practices for using prepared statements in MySQL applications?"
+    },
+    {
+      "num": 31,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "What is dynamic SQL in MySQL?"
+    },
+    {
+      "num": 32,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "What is the difference between static SQL and dynamic SQL?"
+    },
+    {
+      "num": 33,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "What are the advantages of using dynamic SQL?"
+    },
+    {
+      "num": 34,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "What are the disadvantages of using dynamic SQL?"
+    },
+    {
+      "num": 35,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "What is the purpose of dynamically building SQL statements?"
+    },
+    {
+      "num": 36,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "How do you construct a SQL query dynamically using `CONCAT()`?"
+    },
+    {
+      "num": 37,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "How do you store a dynamically generated SQL statement in a user-defined variable?"
+    },
+    {
+      "num": 38,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "What are user-defined SQL variables in MySQL?"
+    },
+    {
+      "num": 39,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "What is the difference between local variables and user-defined variables?"
+    },
+    {
+      "num": 40,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "How do you execute a dynamically generated SQL statement?"
+    },
+    {
+      "num": 41,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "What are the steps involved in executing dynamic SQL using `PREPARE`, `EXECUTE`, and `DEALLOCATE PREPARE`?"
+    },
+    {
+      "num": 42,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "How do you execute dynamic SQL inside a stored procedure?"
+    },
+    {
+      "num": 43,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "How do you pass parameters to dynamic SQL inside a stored procedure?"
+    },
+    {
+      "num": 44,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "How do you dynamically construct a `SELECT` statement?"
+    },
+    {
+      "num": 45,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "How do you dynamically construct an `INSERT` statement?"
+    },
+    {
+      "num": 46,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "How do you dynamically construct an `UPDATE` statement?"
+    },
+    {
+      "num": 47,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "How do you dynamically construct a `DELETE` statement?"
+    },
+    {
+      "num": 48,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "How do you dynamically select a table name based on an input parameter?"
+    },
+    {
+      "num": 49,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "How do you dynamically select a column name based on user input?"
+    },
+    {
+      "num": 50,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "How do you implement dynamic filtering using optional input parameters?"
+    },
+    {
+      "num": 51,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "How do you dynamically construct a query with multiple `WHERE` conditions?"
+    },
+    {
+      "num": 52,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "How do you dynamically implement sorting using `ORDER BY`?"
+    },
+    {
+      "num": 53,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "How do you dynamically implement pagination using `LIMIT` and `OFFSET`?"
+    },
+    {
+      "num": 54,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "How do you execute dynamic SQL for multiple tables?"
+    },
+    {
+      "num": 55,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "How do you use dynamic SQL to generate reports based on user-selected criteria?"
+    },
+    {
+      "num": 56,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "What is SQL injection in the context of dynamic SQL?"
+    },
+    {
+      "num": 57,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "How can SQL injection occur when using `CONCAT()` to build SQL statements?"
+    },
+    {
+      "num": 58,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "What are the security risks of executing dynamically generated SQL?"
+    },
+    {
+      "num": 59,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "Why should user input not be directly concatenated into SQL statements?"
+    },
+    {
+      "num": 60,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "How do parameterized prepared statements help prevent SQL injection?"
+    },
+    {
+      "num": 61,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "Why can parameter placeholders not be used for table names and column names?"
+    },
+    {
+      "num": 62,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "How do you safely validate dynamic table names and column names?"
+    },
+    {
+      "num": 63,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "How do you safely construct dynamic `ORDER BY` clauses?"
+    },
+    {
+      "num": 64,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "What are the best practices for writing secure dynamic SQL in MySQL?"
+    },
+    {
+      "num": 65,
+      "section": "33.2 Dynamic SQL (Questions 31\u201365)",
+      "title": "What are the performance considerations when using dynamic SQL?"
+    },
+    {
+      "num": 66,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "What is error handling in MySQL stored programs?"
+    },
+    {
+      "num": 67,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "Why is error handling important in stored procedures?"
+    },
+    {
+      "num": 68,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "What is the purpose of the `DECLARE HANDLER` statement?"
+    },
+    {
+      "num": 69,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "What is the syntax for declaring a handler in MySQL?"
+    },
+    {
+      "num": 70,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "What are the different types of handlers available in MySQL?"
+    },
+    {
+      "num": 71,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "What is a `CONTINUE` handler?"
+    },
+    {
+      "num": 72,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "What is an `EXIT` handler?"
+    },
+    {
+      "num": 73,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "What is the difference between `CONTINUE` and `EXIT` handlers?"
+    },
+    {
+      "num": 74,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "What happens when a `CONTINUE` handler catches an error?"
+    },
+    {
+      "num": 75,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "What happens when an `EXIT` handler catches an error?"
+    },
+    {
+      "num": 76,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "What is the purpose of the `SQLEXCEPTION` condition?"
+    },
+    {
+      "num": 77,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "What is the purpose of the `SQLWARNING` condition?"
+    },
+    {
+      "num": 78,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "What is the purpose of the `NOT FOUND` condition?"
+    },
+    {
+      "num": 79,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "What is the difference between `SQLEXCEPTION`, `SQLWARNING`, and `NOT FOUND`?"
+    },
+    {
+      "num": 80,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "How do you handle duplicate key errors using `DECLARE HANDLER`?"
+    },
+    {
+      "num": 81,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "How do you handle division-by-zero errors in a stored procedure?"
+    },
+    {
+      "num": 82,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "How do you handle errors when a `SELECT INTO` statement returns no rows?"
+    },
+    {
+      "num": 83,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "How do you handle errors when a query returns multiple rows unexpectedly?"
+    },
+    {
+      "num": 84,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "How do you declare a handler for a specific MySQL error code?"
+    },
+    {
+      "num": 85,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "How do you declare a handler for a specific SQLSTATE value?"
+    },
+    {
+      "num": 86,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "What is the purpose of the `SIGNAL` statement?"
+    },
+    {
+      "num": 87,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "How do you generate a custom error message using `SIGNAL`?"
+    },
+    {
+      "num": 88,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "What is the purpose of the `RESIGNAL` statement?"
+    },
+    {
+      "num": 89,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "What is the difference between `SIGNAL` and `RESIGNAL`?"
+    },
+    {
+      "num": 90,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "How do you raise a custom SQLSTATE error in a stored procedure?"
+    },
+    {
+      "num": 91,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "How do you retrieve error information using `GET DIAGNOSTICS`?"
+    },
+    {
+      "num": 92,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "How do you capture MySQL error codes and error messages inside a handler?"
+    },
+    {
+      "num": 93,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "Can you declare multiple handlers inside a stored procedure?"
+    },
+    {
+      "num": 94,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "What happens if multiple handlers match the same error condition?"
+    },
+    {
+      "num": 95,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "What is the scope of a declared handler inside a stored program?"
+    },
+    {
+      "num": 96,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "How do you implement transaction rollback when an error occurs?"
+    },
+    {
+      "num": 97,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "How do you combine `DECLARE HANDLER`, `ROLLBACK`, and `RESIGNAL`?"
+    },
+    {
+      "num": 98,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "How do you implement centralized error handling in MySQL stored procedures?"
+    },
+    {
+      "num": 99,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "How do you handle errors while executing dynamic SQL inside a stored procedure?"
+    },
+    {
+      "num": 100,
+      "section": "33.3 Stored Program Error Handling (Questions 66\u2013100)",
+      "title": "What are the best practices for implementing reliable error handling in MySQL stored programs?"
+    },
+    {
+      "num": 1,
+      "section": "Recommended practical exercises",
+      "title": "Prepare and execute a parameterized `SELECT` query."
+    },
+    {
+      "num": 2,
+      "section": "Recommended practical exercises",
+      "title": "Reuse a prepared statement with different parameter values."
+    },
+    {
+      "num": 3,
+      "section": "Recommended practical exercises",
+      "title": "Create a stored procedure that dynamically selects a table."
+    },
+    {
+      "num": 4,
+      "section": "Recommended practical exercises",
+      "title": "Build dynamic SQL with optional `WHERE` conditions."
+    },
+    {
+      "num": 5,
+      "section": "Recommended practical exercises",
+      "title": "Implement dynamic sorting using `ORDER BY`."
+    },
+    {
+      "num": 6,
+      "section": "Recommended practical exercises",
+      "title": "Prevent SQL injection in dynamic SQL."
+    },
+    {
+      "num": 7,
+      "section": "Recommended practical exercises",
+      "title": "Handle duplicate entry errors using `CONTINUE` handlers."
+    },
+    {
+      "num": 8,
+      "section": "Recommended practical exercises",
+      "title": "Handle missing records using `NOT FOUND`."
+    },
+    {
+      "num": 9,
+      "section": "Recommended practical exercises",
+      "title": "Generate custom errors using `SIGNAL`."
+    },
+    {
+      "num": 10,
+      "section": "Recommended practical exercises",
+      "title": "Implement transaction rollback using `EXIT HANDLER`, `ROLLBACK`, and `RESIGNAL`."
+    }
+  ]
+}

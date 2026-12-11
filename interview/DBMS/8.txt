@@ -1,0 +1,124 @@
+Perfect 👍 Let’s prepare 100 SQL Interview Questions on 🔁 Stored Procedures & Functions in MySQL.
+We’ll break them into the 7 subtopics you listed, with ~14–15 questions each, covering concepts, syntax, execution, parameters, and edge cases.
+
+🔁 100 SQL Interview Questions – Stored Procedures & Functions
+
+1. CREATE PROCEDURE
+	1. What is a stored procedure in MySQL?
+	2. Syntax for CREATE PROCEDURE.
+	3. Difference between a procedure and a function.
+	4. Can a procedure return values?
+	5. What are the advantages of using stored procedures?
+	6. Can stored procedures contain multiple SQL statements?
+	7. Can stored procedures be nested (one calling another)?
+	8. Can procedures include transaction control (COMMIT/ROLLBACK)?
+	9. Can you create a procedure without parameters?
+	10. What happens if you create a procedure with the same name as an existing one?
+	11. Can a procedure be created with default parameter values?
+	12. Can a procedure return multiple result sets?
+	13. Can procedures access tables in other databases?
+	14. Where are stored procedures stored in MySQL?
+
+2. CALL Procedure
+	15. What is the syntax for calling a procedure?
+	16. Can procedures be called inside another procedure?
+	17. Can you call a procedure from a function?
+	18. Can you call procedures with no parameters?
+	19. How do you pass values to IN, OUT, and INOUT parameters?
+	20. Can you call procedures using prepared statements?
+	21. Can a procedure call another procedure recursively?
+	22. What happens if required parameters are not provided?
+	23. Can a procedure be called from a trigger?
+	24. Can a procedure be called in a SELECT statement?
+	25. Can CALL execute procedures returning multiple result sets?
+	26. Can a procedure execution fail due to privileges?
+	27. Can CALL be used inside a transaction?
+	28. Can you call a procedure asynchronously in MySQL?
+
+3. CREATE FUNCTION
+	29. What is a stored function in MySQL?
+	30. Syntax for CREATE FUNCTION.
+	31. Difference between CREATE FUNCTION and CREATE PROCEDURE.
+	32. What data types can a function return?
+	33. Can functions return multiple values?
+	34. Can functions use OUT or INOUT parameters?
+	35. Can functions be used inside SQL queries (like SELECT)?
+	36. Can functions access tables?
+	37. Can a function include transaction control statements?
+	38. Can functions return dynamic SQL results?
+	39. Can functions call other functions?
+	40. Can functions call procedures?
+	41. Where are functions stored in MySQL?
+	42. Can you use aggregate functions inside user-defined functions?
+
+4. IN, OUT, INOUT parameters
+	43. Difference between IN, OUT, and INOUT parameters.
+	44. Can procedures have only OUT parameters?
+	45. Can a procedure have no parameters?
+	46. Can OUT parameters return NULL?
+	47. Can INOUT parameters hold default values?
+	48. Can a function have OUT or INOUT parameters?
+	49. Can procedures have a mix of IN, OUT, and INOUT parameters?
+	50. Can OUT parameters be used in SELECT queries?
+	51. How are OUT parameters handled internally in MySQL?
+	52. What happens if you don’t assign a value to an OUT parameter?
+	53. Can INOUT parameters cause performance issues?
+	54. Can IN, OUT, INOUT parameters be of any data type?
+	55. Can INOUT parameters be used to simulate return values?
+	56. Can INOUT parameters be used with cursors?
+
+5. DELIMITER command
+	57. Why is the DELIMITER command needed in MySQL?
+	58. What is the default delimiter in MySQL?
+	59. Can you change delimiter to any symbol?
+	60. What happens if you forget to change delimiter when creating a procedure?
+	61. Can DELIMITER be used in stored procedure body?
+	62. Can you switch back to default delimiter after procedure creation?
+	63. Can DELIMITER be used in MySQL Workbench vs CLI differently?
+	64. Does DELIMITER affect execution speed?
+	65. Can DELIMITER be used in scripts only, not inside SQL?
+	66. Why is DELIMITER // commonly used for procedures?
+	67. Can DELIMITER be changed inside a transaction?
+	68. Is DELIMITER part of SQL standard?
+	69. What happens if delimiter conflicts with string literals?
+	70. Does DELIMITER affect CALL commands?
+
+6. RETURN statement
+	71. What is the purpose of RETURN in MySQL functions?
+	72. Difference between RETURN in functions vs procedures.
+	73. Can RETURN be used in stored procedures?
+	74. Can a function return NULL?
+	75. Can a function return multiple values?
+	76. Can RETURN be used in a trigger?
+	77. What happens if RETURN is used in a procedure?
+	78. Can RETURN exit early from a function?
+	79. Can RETURN be used inside loops in a function?
+	80. Can RETURN return expressions instead of constants?
+	81. Can RETURN return aggregate function results?
+	82. Is RETURN mandatory in functions?
+	83. Can RETURN type be different from declared function return type?
+	84. Can RETURN be used multiple times in one function?
+
+7. DROP PROCEDURE / FUNCTION
+	85. Syntax for DROP PROCEDURE.
+	86. Syntax for DROP FUNCTION.
+	87. Can multiple procedures be dropped in one statement?
+	88. What happens if you drop a procedure currently in use?
+	89. What error occurs when dropping a non-existing procedure?
+	90. Can DROP PROCEDURE remove all dependent objects?
+	91. Can DROP FUNCTION affect queries that use the function?
+	92. Can procedures/functions be dropped by a normal user?
+	93. Can DROP be rolled back?
+	94. Can DROP FUNCTION be prevented by dependency checks?
+	95. Can you drop system functions in MySQL?
+	96. Can DROP be executed inside another procedure?
+	97. Can DROP FUNCTION be conditional (IF EXISTS)?
+	98. Does dropping a function remove its privileges automatically?
+	99. Where to check dropped procedures/functions (metadata)?
+	100. Can DROP affect performance temporarily due to cache invalidation?
+
+✅ That’s 100 SQL Interview Questions on Stored Procedures & Functions (from basics to tricky edge cases).
+👉 Do you want me to move next to 100 Questions on Triggers & Events (AFTER INSERT/UPDATE/DELETE, BEFORE triggers, SCHEDULER events)?
+
+From <https://chatgpt.com/c/68bfc98b-5634-8321-b3d0-d1c200ce635b> 
+

@@ -1,0 +1,128 @@
+Perfect 👌 Now let’s build 100 SQL Interview Questions on ⚙️ Constraints & Indexes.
+We’ll cover 9 subtopics (about 10–12 Qs each), mixing definition, syntax, edge cases, performance, and real-world scenarios.
+
+⚙️ 100 SQL Interview Questions – Constraints & Indexes
+
+1. PRIMARY KEY constraint
+	1. What is a PRIMARY KEY in SQL?
+	2. Can a table have more than one PRIMARY KEY?
+	3. Difference between PRIMARY KEY and UNIQUE constraint.
+	4. Can a PRIMARY KEY column contain NULL values?
+	5. Can PRIMARY KEY be auto-incremented?
+	6. Can PRIMARY KEY be composite (multiple columns)?
+	7. Can you drop a PRIMARY KEY from a table?
+	8. Can a table have both PRIMARY KEY and UNIQUE constraints?
+	9. What happens if you insert duplicate values in a PRIMARY KEY column?
+	10. Difference between PRIMARY KEY in MySQL and Oracle.
+	11. Can PRIMARY KEY be changed after table creation?
+
+2. FOREIGN KEY constraint
+	12. What is a FOREIGN KEY in SQL?
+	13. Can a table have multiple FOREIGN KEYS?
+	14. Difference between PRIMARY KEY and FOREIGN KEY.
+	15. Can FOREIGN KEY reference a non-PRIMARY column?
+	16. What happens if you delete a referenced row in FOREIGN KEY?
+	17. Difference between ON DELETE CASCADE and ON DELETE SET NULL.
+	18. Can FOREIGN KEY reference multiple columns?
+	19. Can FOREIGN KEY reference a table without PRIMARY KEY?
+	20. Can FOREIGN KEY values be NULL?
+	21. Can FOREIGN KEY constraints be disabled temporarily?
+	22. How does FOREIGN KEY affect performance?
+
+3. UNIQUE constraint
+	23. What is a UNIQUE constraint?
+	24. Difference between UNIQUE and PRIMARY KEY.
+	25. Can UNIQUE constraint allow NULL values?
+	26. Can a table have multiple UNIQUE constraints?
+	27. Can UNIQUE constraint be composite?
+	28. Can UNIQUE constraint be dropped?
+	29. Is UNIQUE constraint automatically indexed?
+	30. What happens if duplicate values are inserted in UNIQUE column?
+	31. Difference between UNIQUE INDEX and UNIQUE constraint.
+	32. Can UNIQUE constraint be added after table creation?
+
+4. CHECK constraint (MySQL 8+)
+	33. What is a CHECK constraint?
+	34. Was CHECK supported in MySQL before version 8?
+	35. Can CHECK enforce multiple conditions?
+	36. Can CHECK constraint reference other columns?
+	37. What happens if inserted value violates CHECK constraint?
+	38. Can CHECK constraints use functions?
+	39. Can multiple CHECK constraints be applied on the same column?
+	40. Can CHECK constraint be added or modified after table creation?
+	41. Can CHECK be bypassed using TRIGGERS?
+	42. Performance impact of CHECK constraints.
+
+5. INDEX
+	43. What is an INDEX in SQL?
+	44. How does INDEX improve performance?
+	45. Can a table have multiple indexes?
+	46. Difference between INDEX and PRIMARY KEY.
+	47. Can INDEX contain duplicate values?
+	48. What types of indexes exist in MySQL?
+	49. Does INDEX increase storage usage?
+	50. Does INDEX slow down INSERT/UPDATE operations?
+	51. Can INDEX be created on multiple columns?
+	52. Can you drop an INDEX?
+	53. How do you check if a query is using an INDEX?
+
+6. UNIQUE INDEX
+	54. What is a UNIQUE INDEX?
+	55. Difference between UNIQUE INDEX and UNIQUE constraint.
+	56. Can UNIQUE INDEX allow NULL values?
+	57. Can UNIQUE INDEX be composite?
+	58. What happens if duplicate values are inserted with UNIQUE INDEX?
+	59. Is UNIQUE INDEX automatically created when adding UNIQUE constraint?
+	60. Can UNIQUE INDEX be dropped?
+	61. Can you create UNIQUE INDEX on multiple columns?
+	62. Is UNIQUE INDEX faster than UNIQUE constraint?
+	63. Can UNIQUE INDEX be used on computed columns?
+
+7. FULLTEXT INDEX
+	64. What is FULLTEXT INDEX in MySQL?
+	65. Which data types support FULLTEXT INDEX?
+	66. Difference between FULLTEXT INDEX and normal INDEX.
+	67. Can FULLTEXT INDEX be used on multiple columns?
+	68. Difference between FULLTEXT INDEX and LIKE operator.
+	69. What search modes are available in FULLTEXT (e.g., natural language, boolean)?
+	70. Can FULLTEXT INDEX be combined with WHERE conditions?
+	71. Can FULLTEXT INDEX work with non-English text?
+	72. What is minimum word length for FULLTEXT in MySQL?
+	73. Is FULLTEXT INDEX supported in InnoDB?
+	74. Performance considerations for FULLTEXT INDEX.
+
+8. COMPOSITE INDEX
+	75. What is a COMPOSITE INDEX?
+	76. How many columns can be in a COMPOSITE INDEX?
+	77. Difference between single-column INDEX and COMPOSITE INDEX.
+	78. What is the leftmost prefix rule in COMPOSITE INDEX?
+	79. Can COMPOSITE INDEX include PRIMARY KEY column?
+	80. Does column order matter in COMPOSITE INDEX?
+	81. How do queries benefit from COMPOSITE INDEX?
+	82. Can COMPOSITE INDEX have duplicate values?
+	83. Can COMPOSITE INDEX be UNIQUE?
+	84. Can COMPOSITE INDEX be used for partial matches?
+	85. How does COMPOSITE INDEX impact write performance?
+
+9. SHOW INDEX
+	86. What does SHOW INDEX command do?
+	87. Can SHOW INDEX display both UNIQUE and NON-UNIQUE indexes?
+	88. What columns are displayed by SHOW INDEX?
+	89. Difference between SHOW INDEX and SHOW KEYS.
+	90. Can SHOW INDEX output be filtered by column?
+	91. Can SHOW INDEX display PRIMARY KEY information?
+	92. How do you interpret cardinality in SHOW INDEX?
+	93. Can SHOW INDEX show FULLTEXT indexes?
+	94. Can SHOW INDEX show composite indexes?
+	95. Can SHOW INDEX be used with views?
+	96. Is SHOW INDEX output same across all MySQL engines?
+	97. What does ‘Seq_in_index’ mean in SHOW INDEX output?
+	98. How do you find duplicate indexes using SHOW INDEX?
+	99. How do you know if an index is being used by a query?
+	100. How does SHOW INDEX differ from INFORMATION_SCHEMA.STATISTICS?
+
+✅ That’s 100 SQL Interview Questions on Constraints & Indexes.
+👉 Next, do you want me to prepare 100 Questions on Transactions & Concurrency Control (COMMIT, ROLLBACK, SAVEPOINT, LOCKS, ISOLATION LEVELS, ACID Properties)?
+
+From <https://chatgpt.com/c/68bfc98b-5634-8321-b3d0-d1c200ce635b> 
+

@@ -1,0 +1,131 @@
+Perfect 👍
+Now you want 100 SQL interview questions only from the category: Database & Table Management (10 subtopics you listed).
+I’ll create 100 questions (10 per subtopic) — covering definitions, syntax, use cases, edge cases, and tricky interview-style variations.
+
+🏗️ 100 SQL Interview Questions – Database & Table Management
+
+1. CREATE DATABASE
+	1. What is the syntax for creating a database in MySQL?
+	2. Can you create multiple databases with a single CREATE DATABASE statement?
+	3. What is the difference between CREATE DATABASE and CREATE SCHEMA in MySQL?
+	4. How do you ensure a database is only created if it doesn’t already exist?
+	5. Can you specify a default character set when creating a database?
+	6. Can you set collation while creating a database?
+	7. What happens if you try to create a database with a name that already exists?
+	8. Is database name case-sensitive in MySQL?
+	9. Can you create a database with spaces in its name?
+	10. How do you check if a database was created successfully?
+
+2. USE database
+	11. What does the USE statement do in MySQL?
+	12. Can you use multiple databases at the same time?
+	13. What happens if you run a query without selecting a database using USE?
+	14. Is the USE command case-sensitive?
+	15. Can a user without privileges execute USE on a database?
+	16. Can USE database be rolled back inside a transaction?
+	17. How do you switch from one database to another?
+	18. What happens if you USE a non-existent database?
+	19. How do you check the current database being used?
+	20. Can USE command be executed inside a stored procedure?
+
+3. DROP DATABASE
+	21. What is the syntax of DROP DATABASE?
+	22. What happens when you drop a database?
+	23. Can DROP DATABASE be rolled back?
+	24. Difference between DROP DATABASE and DELETE DATABASE (if exists).
+	25. Can you drop multiple databases with one statement?
+	26. What is the effect of DROP DATABASE on users and permissions?
+	27. How do you safely drop a database only if it exists?
+	28. What happens to tables and data when DROP DATABASE is executed?
+	29. Can you recover a dropped database?
+	30. Is DROP DATABASE faster than manually dropping each table?
+
+4. CREATE TABLE
+	31. What is the syntax for CREATE TABLE?
+	32. What is the difference between TEMPORARY and normal tables?
+	33. How do you create a table with a primary key?
+	34. How do you create a table with a foreign key?
+	35. Can a table be created without any columns?
+	36. What is the purpose of the IF NOT EXISTS clause in CREATE TABLE?
+	37. Can you copy an existing table structure into a new table?
+	38. How do you copy both data and structure into a new table?
+	39. Can you create a table with ENUM or SET data types?
+	40. What happens if you create a table with duplicate column names?
+
+5. ALTER TABLE
+	41. What is the ALTER TABLE command used for?
+	42. How do you add a new column to an existing table?
+	43. How do you rename a column in MySQL?
+	44. How do you change the data type of a column?
+	45. How do you drop a column from a table?
+	46. Can you change the order of columns using ALTER TABLE?
+	47. How do you add a primary key to an existing table?
+	48. How do you drop a foreign key from a table?
+	49. Difference between MODIFY and CHANGE in ALTER TABLE.
+	50. Can you rename a table using ALTER TABLE?
+
+6. DROP TABLE
+	51. What does DROP TABLE do?
+	52. Can you drop multiple tables at once?
+	53. What happens if you drop a table that does not exist?
+	54. What is the difference between DROP TABLE and TRUNCATE TABLE?
+	55. Does DROP TABLE also remove indexes and constraints?
+	56. Can DROP TABLE be rolled back inside a transaction?
+	57. Difference between DROP TABLE and DELETE FROM table.
+	58. Can you drop a TEMPORARY table without affecting the real table?
+	59. What happens to dependent views when a table is dropped?
+	60. Can you prevent accidental DROP TABLE operations?
+
+7. RENAME TABLE
+	61. What is the syntax for renaming a table?
+	62. Can you rename multiple tables in one RENAME TABLE statement?
+	63. What happens if the new name already exists?
+	64. Difference between RENAME TABLE and ALTER TABLE … RENAME.
+	65. Can you rename a TEMPORARY table?
+	66. Does renaming a table affect foreign key relationships?
+	67. Is renaming a table a DDL or DML operation?
+	68. Can renaming a table be rolled back?
+	69. Does renaming affect triggers linked to the table?
+	70. Can you rename a table across different databases?
+
+8. SHOW TABLES
+	71. What does SHOW TABLES do?
+	72. Can you list tables from another database without switching?
+	73. How do you list only tables that match a certain pattern?
+	74. Difference between SHOW TABLES and INFORMATION_SCHEMA.TABLES.
+	75. Can SHOW TABLES display temporary tables?
+	76. How do you show only base tables excluding views?
+	77. Can SHOW TABLES be filtered by LIKE?
+	78. How do you list tables along with their storage engine?
+	79. How do you check which tables belong to a specific user?
+	80. Can SHOW TABLES display hidden/system tables?
+
+9. DESCRIBE table
+	81. What does DESCRIBE command do in MySQL?
+	82. Difference between DESCRIBE and SHOW COLUMNS.
+	83. What information does DESCRIBE return?
+	84. Can DESCRIBE show foreign key constraints?
+	85. How do you find default values of columns using DESCRIBE?
+	86. Does DESCRIBE display indexes?
+	87. How do you get column comments in MySQL?
+	88. Can DESCRIBE be run on views?
+	89. Difference between DESCRIBE and EXPLAIN.
+	90. Can DESCRIBE output be queried programmatically?
+
+10. TRUNCATE TABLE
+	91. What is TRUNCATE TABLE used for?
+	92. Difference between TRUNCATE TABLE and DELETE FROM table.
+	93. Is TRUNCATE TABLE a DDL or DML command?
+	94. Can TRUNCATE TABLE be rolled back in MySQL?
+	95. What happens to AUTO_INCREMENT values when TRUNCATE is executed?
+	96. Can TRUNCATE be applied to a table with foreign key constraints?
+	97. Does TRUNCATE fire triggers?
+	98. Can TRUNCATE TABLE be executed on a temporary table?
+	99. Is TRUNCATE faster than DELETE? Why?
+	100. What happens if you TRUNCATE a table that doesn’t exist?
+
+✅ That’s 100 SQL interview questions strictly based on Database & Table Management (your given 10 topics).
+Would you like me to now prepare the next set of 100 questions for “Data Retrieval & Filtering (SELECT, WHERE, ORDER BY, etc.)” so we continue building a full 500-question SQL interview prep set?
+
+From <https://chatgpt.com/c/68bfc98b-5634-8321-b3d0-d1c200ce635b> 
+

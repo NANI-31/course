@@ -1,0 +1,5 @@
+department_id,department_name,manager,budget
+D01,IT,Suresh,500000
+D02,HR,Neha,200000
+D03,Finance,Ramesh,300000
+D04,Sales,Prakash,400000

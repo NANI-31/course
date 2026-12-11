@@ -1,0 +1,124 @@
+Perfect 👍 Let’s prepare 100 SQL Interview Questions on 🔄 Views & Triggers in MySQL.
+We’ll split into 6 subtopics (your list), with ~16–17 questions each, covering syntax, concepts, advantages, limitations, and tricky cases.
+
+🔄 100 SQL Interview Questions – Views & Triggers
+
+1. CREATE VIEW
+	1. What is a VIEW in MySQL?
+	2. Syntax for CREATE VIEW.
+	3. Difference between a view and a table.
+	4. Can a view be created on multiple tables?
+	5. Can a view be created using JOIN?
+	6. Can you create a view with WHERE conditions?
+	7. Can a view contain aggregate functions?
+	8. Can a view be nested (a view based on another view)?
+	9. Can a view include ORDER BY?
+	10. What is a simple vs complex view?
+	11. Can views be created on views across different databases?
+	12. Where are views stored in MySQL?
+	13. Do views improve query performance?
+	14. Can you use parameters in a view?
+	15. Can a view be created with SELECT * ?
+	16. Difference between materialized view and normal view.
+
+2. UPDATE VIEW
+	17. Can you update data through a view?
+	18. Which views are updatable in MySQL?
+	19. Can you insert rows through a view?
+	20. Can you delete rows through a view?
+	21. Can views with joins be updatable?
+	22. What happens if you update a column not present in the base table?
+	23. Can views with aggregate functions be updated?
+	24. Can views created with DISTINCT be updated?
+	25. Can you update through a nested view?
+	26. Can you update through views with subqueries?
+	27. Difference between updatable and non-updatable views.
+	28. What is the WITH CHECK OPTION in views?
+	29. Can you enforce data integrity using views?
+	30. Can updating a view affect multiple base tables?
+	31. Can you update a view with UNION?
+	32. Are triggers fired when updating a view?
+
+3. DROP VIEW
+	33. What is the syntax for DROP VIEW?
+	34. Can you drop multiple views in one statement?
+	35. What happens if you drop a view used in queries?
+	36. Can you drop a view referenced by another view?
+	37. Can DROP VIEW be rolled back?
+	38. Can you drop a system-defined view?
+	39. What error occurs if you drop a non-existing view?
+	40. Can you conditionally drop a view (IF EXISTS)?
+	41. Does dropping a view affect the base table?
+	42. Can DROP VIEW remove multiple versions of a view?
+	43. Can DROP VIEW be done by a user without DROP privilege?
+	44. Does dropping a view free up storage space?
+	45. Can DROP VIEW cause dependent queries to fail?
+	46. Does DROP VIEW remove triggers associated with it?
+	47. Can you drop temporary views in MySQL?
+	48. Does DROP VIEW log into binary logs?
+
+4. CREATE TRIGGER
+	49. What is a trigger in MySQL?
+	50. Syntax for CREATE TRIGGER.
+	51. Difference between trigger and stored procedure.
+	52. Can you create triggers for multiple events on the same table?
+	53. Can you create triggers on a view?
+	54. Can you create a trigger for INSERT, UPDATE, DELETE?
+	55. Can a trigger call a procedure?
+	56. Can you create multiple triggers for the same event?
+	57. Can triggers be created at the database level?
+	58. Where are triggers stored in MySQL?
+	59. Can triggers include transaction control (COMMIT/ROLLBACK)?
+	60. Can triggers modify other tables?
+	61. Can you create recursive triggers?
+	62. Can triggers handle errors/exceptions?
+	63. Do triggers run automatically on scheduled events?
+	64. What is the maximum number of triggers per table?
+
+5. BEFORE vs AFTER triggers
+	65. What is a BEFORE trigger?
+	66. What is an AFTER trigger?
+	67. Difference between BEFORE and AFTER triggers.
+	68. Which trigger type allows modifying inserted data?
+	69. Can BEFORE triggers be used for validation?
+	70. Can AFTER triggers be used for auditing?
+	71. Can both BEFORE and AFTER triggers exist on the same table?
+	72. Which runs first if both BEFORE and AFTER triggers exist?
+	73. Can BEFORE triggers prevent a row from being inserted?
+	74. Can AFTER triggers rollback an operation?
+	75. Can BEFORE triggers update values of NEW row?
+	76. Can AFTER triggers modify OLD values?
+	77. Which is better for logging – BEFORE or AFTER triggers?
+	78. Can BEFORE triggers be used to check constraints?
+	79. Can AFTER triggers cause performance overhead?
+	80. Are BEFORE and AFTER triggers supported for all DML operations?
+
+6. DROP TRIGGER
+	81. What is the syntax for DROP TRIGGER?
+	82. Can you drop multiple triggers in one command?
+	83. Can DROP TRIGGER remove both BEFORE and AFTER triggers?
+	84. What error occurs if you drop a non-existing trigger?
+	85. Can you drop triggers created by another user?
+	86. Can DROP TRIGGER be rolled back?
+	87. Does DROP TRIGGER affect existing data?
+	88. Can DROP TRIGGER remove dependent triggers automatically?
+	89. Does DROP TRIGGER remove trigger definitions from INFORMATION_SCHEMA?
+	90. Can DROP TRIGGER fail due to active transactions?
+	91. Can you drop triggers conditionally (IF EXISTS)?
+	92. Can DROP TRIGGER be done on system tables?
+	93. Does DROP TRIGGER affect binary logs?
+	94. Can DROP TRIGGER cause replication issues?
+	95. Can DROP TRIGGER affect performance?
+	96. Where to check dropped triggers history?
+
+Bonus – Real-world Scenarios
+	97. How would you use a view to restrict sensitive data exposure?
+	98. How would you use a trigger for auditing login activity?
+	99. How do you ensure triggers do not create infinite loops?
+	100. How do you choose between using a trigger vs application logic?
+
+✅ That’s a complete 100-question bank for Views & Triggers in MySQL interviews.
+👉 Do you want me to now prepare 100 Questions on Transactions & Concurrency Control (COMMIT, ROLLBACK, SAVEPOINT, LOCKS, ISOLATION LEVELS, Deadlocks)?
+
+From <https://chatgpt.com/c/68bfc98b-5634-8321-b3d0-d1c200ce635b> 
+

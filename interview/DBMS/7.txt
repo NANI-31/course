@@ -1,0 +1,128 @@
+Got it 👍 Let’s build 100 SQL Interview Questions on 🔐 User & Access Management in MySQL.
+We’ll split them into the 8 subtopics you listed, with ~12–13 questions each, covering concepts, syntax, security, real-world scenarios, and tricky edge cases.
+
+🔐 100 SQL Interview Questions – User & Access Management
+
+1. CREATE USER
+	1. What is the syntax for CREATE USER in MySQL?
+	2. Can you create a user without a password in MySQL?
+	3. Difference between CREATE USER and GRANT.
+	4. Can two users have the same username but different hosts?
+	5. What does 'user'@'localhost' mean in MySQL?
+	6. How do you create a user that can connect from any host?
+	7. Can you create multiple users with one CREATE USER statement?
+	8. What happens if you try to create an already existing user?
+	9. Can you assign privileges while creating a user?
+	10. How do you create a user with SSL/TLS requirement?
+	11. Can CREATE USER fail due to insufficient privileges?
+	12. Which system table stores user information in MySQL?
+
+2. DROP USER
+	13. What is the syntax of DROP USER in MySQL?
+	14. Can you drop multiple users in a single command?
+	15. What happens to a dropped user’s privileges?
+	16. Can you drop a user that never logged in?
+	17. What happens if you drop a user who owns objects (like views)?
+	18. Can you drop the currently logged-in user?
+	19. Difference between DROP USER and REVOKE ALL PRIVILEGES.
+	20. Can you drop a user without CREATE USER privilege?
+	21. What error occurs if you try to drop a non-existing user?
+	22. How do you drop a user only from a specific host?
+	23. Does dropping a user automatically clean up grants in grant tables?
+	24. Can you drop a default MySQL system user (like mysql.sys)?
+
+3. GRANT privileges
+	25. What is the syntax of GRANT in MySQL?
+	26. Difference between GRANT and CREATE USER.
+	27. What is the difference between ALL PRIVILEGES and GRANT OPTION?
+	28. Can you grant privileges on multiple databases at once?
+	29. Can you grant privileges on specific columns of a table?
+	30. Difference between global, database, table, and column-level privileges.
+	31. Can you grant privileges to a role instead of a user?
+	32. Can one user grant privileges to another?
+	33. What is the difference between WITH GRANT OPTION and normal GRANT?
+	34. What happens if you try to grant a privilege twice?
+	35. Can you grant EXECUTE privilege for stored procedures?
+	36. Can GRANT be rolled back after execution?
+
+4. REVOKE privileges
+	37. What is the syntax for REVOKE in MySQL?
+	38. Difference between REVOKE and DROP USER.
+	39. Can you revoke specific column-level privileges?
+	40. What happens if you revoke a privilege that was never granted?
+	41. Can you revoke GRANT OPTION separately from other privileges?
+	42. Can you revoke privileges from a role?
+	43. What happens to active sessions after privileges are revoked?
+	44. Difference between REVOKE ALL PRIVILEGES and DROP USER.
+	45. Can you revoke multiple privileges in one command?
+	46. Can REVOKE remove privileges inherited from roles?
+	47. Can privileges be restored automatically if revoked by mistake?
+	48. Can you revoke privileges without SUPER or GRANT OPTION privilege?
+
+5. SHOW GRANTS
+	49. What is the syntax of SHOW GRANTS in MySQL?
+	50. Can SHOW GRANTS display privileges for another user?
+	51. What is the difference between SHOW GRANTS and querying mysql.user table?
+	52. Can SHOW GRANTS display column-level privileges?
+	53. Does SHOW GRANTS include privileges granted via roles?
+	54. What is the output format of SHOW GRANTS?
+	55. Can SHOW GRANTS be restricted to prevent privilege exposure?
+	56. Does SHOW GRANTS reflect unflushed changes to grant tables?
+	57. Can you use SHOW GRANTS without SELECT privileges on mysql schema?
+	58. How do you check if a user has WITH GRANT OPTION using SHOW GRANTS?
+	59. How do you interpret GRANT USAGE ON *.* TO 'user'@'host'?
+	60. What happens if you run SHOW GRANTS for a dropped user?
+
+6. User roles (MySQL 8+)
+	61. What are roles in MySQL?
+	62. How do you create a role in MySQL?
+	63. Difference between a role and a user.
+	64. Can roles have other roles assigned?
+	65. Can one user have multiple roles?
+	66. What is the purpose of SET ROLE?
+	67. Can a role exist without any privileges?
+	68. Difference between default roles and active roles.
+	69. Can roles be granted WITH ADMIN OPTION?
+	70. Can roles be dropped?
+	71. Do roles simplify privilege management in large systems?
+	72. Can roles be migrated between databases easily?
+
+7. Password management
+	73. What is the syntax for setting a password in MySQL?
+	74. Difference between ALTER USER and SET PASSWORD.
+	75. Can you force a user to change password on next login?
+	76. What is password expiration policy in MySQL 8?
+	77. Can you enforce password complexity rules?
+	78. What are password reuse restrictions?
+	79. Difference between mysql_native_password and caching_sha2_password.
+	80. How do you lock/unlock a user account?
+	81. Can MySQL integrate with external authentication (e.g., LDAP, PAM)?
+	82. What happens when a user’s password expires?
+	83. Can you reset another user’s password without their old one?
+	84. Where are user passwords stored in MySQL?
+
+8. FLUSH PRIVILEGES
+	85. What does FLUSH PRIVILEGES do in MySQL?
+	86. Is FLUSH PRIVILEGES needed after GRANT/REVOKE?
+	87. When is FLUSH PRIVILEGES mandatory?
+	88. Difference between FLUSH PRIVILEGES and restarting MySQL.
+	89. Can FLUSH PRIVILEGES be run by a normal user?
+	90. Can FLUSH PRIVILEGES lock tables?
+	91. Does FLUSH PRIVILEGES affect active sessions?
+	92. What happens if you modify mysql.user table without flushing privileges?
+	93. Can FLUSH PRIVILEGES reload SSL/TLS settings?
+	94. Is FLUSH PRIVILEGES logged in binary logs?
+	95. Can FLUSH PRIVILEGES cause performance issues?
+	96. Does MySQL automatically flush privileges under certain conditions?
+
+Bonus (Real-world & tricky scenarios)
+	97. How do you grant read-only access to a specific database?
+	98. How do you allow a user to connect from multiple hosts?
+	99. How do you create a read-only replica user for replication?
+	100. How do you audit which users have SUPER privileges?
+
+✅ That’s a complete 100-question bank on User & Access Management for MySQL interviews.
+👉 Do you want me to prepare the next 100 Questions on Transactions & Concurrency Control (COMMIT, ROLLBACK, SAVEPOINT, LOCKS, ISOLATION LEVELS)?
+
+From <https://chatgpt.com/c/68bfc98b-5634-8321-b3d0-d1c200ce635b> 
+

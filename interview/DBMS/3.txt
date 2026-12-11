@@ -1,0 +1,125 @@
+Perfect 👌
+Now we’ll cover 100 SQL interview questions only from the category: DML (Data Manipulation Language) based on your 6 subtopics.
+That’s about 15–20 questions per subtopic, focusing on syntax, behavior, use cases, and tricky interview scenarios.
+
+✍️ 100 SQL Interview Questions – DML (Data Manipulation Language)
+
+1. INSERT INTO
+	1. What is the basic syntax of INSERT INTO?
+	2. Can you insert values into only selected columns?
+	3. What happens if you don’t specify all columns while inserting?
+	4. How do you insert a NULL value into a column?
+	5. Can you insert data into a table without specifying column names?
+	6. What happens if you insert a duplicate primary key value?
+	7. Can you insert into a table using a SELECT query?
+	8. What’s the difference between INSERT INTO … VALUES and INSERT INTO … SET syntax in MySQL?
+	9. How do you insert data from one table into another table?
+	10. What happens if data type mismatches during insertion?
+	11. Can you insert data into an AUTO_INCREMENT column manually?
+	12. How do you insert the current timestamp into a column?
+	13. What happens if you omit a NOT NULL column without a default value?
+	14. How do you insert binary data into a table?
+	15. Can you insert results of an aggregate function directly into a table?
+
+2. INSERT Multiple Rows
+	16. How do you insert multiple rows in a single INSERT statement?
+	17. What’s the advantage of inserting multiple rows at once?
+	18. Can you insert multiple rows with different column sets in a single statement?
+	19. What is the maximum number of rows you can insert in one INSERT statement?
+	20. Can you use multiple SELECT queries in a single INSERT statement?
+	21. How do you insert multiple rows into only specific columns?
+	22. What happens if one row in multiple-row insert violates a constraint?
+	23. Can you insert multiple rows with AUTO_INCREMENT column values?
+	24. Is multi-row insert faster than inserting row by row? Why?
+	25. How do you insert multiple rows with default values?
+	26. Can you insert multiple rows using subquery results?
+	27. Can you mix literal values and SELECT results in one INSERT?
+	28. How do you insert multiple rows into a table with ENUM/SET values?
+	29. Can you insert duplicate rows in multiple-row insert?
+	30. How do you debug errors when inserting multiple rows?
+
+3. UPDATE
+	31. What is the basic syntax of UPDATE in MySQL?
+	32. Can you update multiple columns at once?
+	33. How do you update all rows in a table?
+	34. Difference between UPDATE with WHERE clause and without WHERE clause.
+	35. How do you update values using another table’s data?
+	36. How do you update based on a subquery?
+	37. Can you update using a JOIN in MySQL?
+	38. What happens if multiple rows match the WHERE condition?
+	39. Can you update an AUTO_INCREMENT column manually?
+	40. Can you update a primary key value?
+	41. What happens if updated value violates a UNIQUE constraint?
+	42. Can you update a column with NULL values?
+	43. How do you update rows conditionally with CASE statements?
+	44. How to update rows randomly?
+	45. How do you update large datasets efficiently?
+
+4. DELETE
+	46. What is the difference between DELETE and TRUNCATE?
+	47. Can you delete multiple rows with one DELETE statement?
+	48. What happens if DELETE is used without WHERE clause?
+	49. Can you delete based on a subquery?
+	50. Difference between DELETE and DROP.
+	51. Can DELETE affect foreign key-related rows?
+	52. What is ON DELETE CASCADE?
+	53. Does DELETE reset AUTO_INCREMENT values?
+	54. Can DELETE be rolled back in MySQL?
+	55. How do you delete duplicate rows from a table?
+	56. Can you delete from multiple tables in one query?
+	57. What happens if you delete a row referenced by another table without cascade?
+	58. Does DELETE fire triggers?
+	59. Can DELETE work with LIMIT?
+	60. How do you delete only the oldest record in a table?
+
+5. UPSERT (INSERT … ON DUPLICATE KEY UPDATE)
+	61. What is an UPSERT in MySQL?
+	62. What is the syntax for INSERT … ON DUPLICATE KEY UPDATE?
+	63. Can UPSERT work without a UNIQUE or PRIMARY KEY?
+	64. What happens if no duplicate key exists?
+	65. What happens if duplicate key exists?
+	66. Can UPSERT update multiple columns?
+	67. Can UPSERT insert multiple rows at once?
+	68. What’s the difference between UPSERT and REPLACE INTO?
+	69. Can UPSERT update AUTO_INCREMENT columns?
+	70. How do you UPSERT when using composite keys?
+	71. Can UPSERT update only if certain conditions are met?
+	72. What is the performance impact of UPSERT compared to plain INSERT?
+	73. Can UPSERT be used with subqueries?
+	74. How do you UPSERT data from another table?
+	75. Can UPSERT fire triggers?
+
+6. REPLACE INTO
+	76. What is the purpose of REPLACE INTO?
+	77. How does REPLACE INTO differ from INSERT?
+	78. What happens if a row with the same primary key already exists?
+	79. Does REPLACE INTO delete existing rows before inserting?
+	80. Does REPLACE INTO reset AUTO_INCREMENT values?
+	81. Can REPLACE INTO be used with multiple rows?
+	82. Can REPLACE INTO work without a primary key or unique key?
+	83. Does REPLACE INTO fire DELETE and INSERT triggers?
+	84. How do you REPLACE INTO with partial column values?
+	85. What happens if you REPLACE INTO with a NULL value for a NOT NULL column?
+	86. Difference between REPLACE INTO and UPSERT.
+	87. Can REPLACE INTO be used to overwrite only specific columns?
+	88. What happens to foreign key relationships on REPLACE INTO?
+	89. Can REPLACE INTO cause data loss?
+	90. Is REPLACE INTO slower than UPSERT?
+
+7. General DML Conceptual/Edge Case Questions
+	91. What are DML commands in SQL?
+	92. Difference between DML and DDL commands.
+	93. Are DML commands auto-committed in MySQL?
+	94. Can DML operations be rolled back?
+	95. Which is faster: INSERT or UPDATE for modifying data?
+	96. What’s the impact of DML operations on indexes?
+	97. How do triggers interact with DML statements?
+	98. What’s the difference between logical delete and physical delete?
+	99. How does MySQL handle transactions with multiple DML operations?
+	100. What are some performance optimization techniques for DML queries?
+
+✅ That’s 100 SQL interview questions fully based on DML (INSERT, UPDATE, DELETE, UPSERT, REPLACE).
+Would you like me to also prepare 100 questions on DQL (Data Query Language: SELECT, WHERE, GROUP BY, HAVING, ORDER BY, LIMIT, etc.) so you’ll have a complete step-by-step interview prep set?
+
+From <https://chatgpt.com/c/68bfc98b-5634-8321-b3d0-d1c200ce635b> 
+

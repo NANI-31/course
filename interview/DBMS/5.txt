@@ -1,0 +1,130 @@
+Perfect, let’s go deep into 🧮 Joins & Subqueries.
+We’ll prepare 100 SQL interview questions based on your 10 subtopics (around 10 questions each, mixing basics, syntax, edge cases, and real interview-style scenarios).
+
+🧮 100 SQL Interview Questions – Joins & Subqueries
+
+1. INNER JOIN
+	1. What is an INNER JOIN in SQL?
+	2. How does INNER JOIN differ from CROSS JOIN?
+	3. What happens if there are no matching rows in INNER JOIN?
+	4. Can INNER JOIN be used with more than two tables?
+	5. Difference between INNER JOIN and EQUI JOIN.
+	6. Can INNER JOIN be replaced by WHERE clause?
+	7. Is INNER JOIN faster than subqueries?
+	8. Can you join a table with itself using INNER JOIN?
+	9. How do NULL values affect INNER JOIN?
+	10. Can INNER JOIN be used with aggregate functions?
+
+2. LEFT JOIN
+	11. What is a LEFT JOIN in SQL?
+	12. Difference between LEFT JOIN and INNER JOIN.
+	13. What values are returned for non-matching rows in LEFT JOIN?
+	14. Can LEFT JOIN be used with multiple tables?
+	15. How do you filter only non-matching rows in a LEFT JOIN?
+	16. Can LEFT JOIN be used with aggregate functions?
+	17. What happens if both tables have NULL values in join column?
+	18. How do you LEFT JOIN a table with itself?
+	19. Does LEFT JOIN affect query performance?
+	20. Can LEFT JOIN be simulated using UNION?
+
+3. RIGHT JOIN
+	21. What is a RIGHT JOIN?
+	22. Difference between RIGHT JOIN and LEFT JOIN.
+	23. Why is RIGHT JOIN less commonly used?
+	24. Can RIGHT JOIN always be rewritten as LEFT JOIN?
+	25. What happens if no matching rows are found in RIGHT JOIN?
+	26. How do you filter only unmatched rows in RIGHT JOIN?
+	27. Can RIGHT JOIN be combined with INNER JOIN?
+	28. Does RIGHT JOIN work with more than two tables?
+	29. Can RIGHT JOIN be used in MySQL?
+	30. Is RIGHT JOIN more efficient than LEFT JOIN?
+
+4. FULL JOIN (MySQL Workaround with UNION)
+	31. What is FULL JOIN?
+	32. Does MySQL support FULL JOIN natively?
+	33. How do you simulate FULL JOIN in MySQL?
+	34. Difference between FULL JOIN and combining LEFT JOIN + RIGHT JOIN.
+	35. What happens if rows exist in both tables?
+	36. Can FULL JOIN be replaced by UNION ALL of LEFT and RIGHT JOIN?
+	37. What’s the performance impact of FULL JOIN workaround in MySQL?
+	38. How do NULLs appear in FULL JOIN?
+	39. Can FULL JOIN return duplicate rows?
+	40. Is FULL JOIN equivalent to OUTER JOIN?
+
+5. CROSS JOIN
+	41. What is CROSS JOIN?
+	42. Difference between CROSS JOIN and INNER JOIN.
+	43. How many rows are returned in CROSS JOIN?
+	44. Can CROSS JOIN be used without ON clause?
+	45. How do you simulate CROSS JOIN using commas in FROM clause?
+	46. Can CROSS JOIN be used with filters?
+	47. Difference between CROSS JOIN and SELF JOIN.
+	48. Does CROSS JOIN work with three or more tables?
+	49. What is a real-world use case of CROSS JOIN?
+	50. Does CROSS JOIN impact performance heavily?
+
+6. SELF JOIN
+	51. What is SELF JOIN?
+	52. Can SELF JOIN be used without aliases?
+	53. Give an example use case of SELF JOIN.
+	54. Difference between SELF JOIN and recursive query.
+	55. Can you SELF JOIN a table with no primary key?
+	56. Can SELF JOIN be combined with aggregate functions?
+	57. How do you join a table with itself on multiple conditions?
+	58. How do NULLs affect SELF JOIN?
+	59. Can SELF JOIN return duplicate rows?
+	60. Is SELF JOIN same as CROSS JOIN with filter?
+
+7. Subqueries in SELECT
+	61. What is a subquery in SELECT clause?
+	62. Can subquery in SELECT return multiple columns?
+	63. Can subqueries be nested in SELECT clause?
+	64. What’s the performance impact of subquery in SELECT?
+	65. Can subquery in SELECT use aggregate functions?
+	66. Can you use subquery in SELECT to calculate running totals?
+	67. Difference between scalar subquery and table subquery.
+	68. What happens if subquery in SELECT returns more than one row?
+	69. Can subquery in SELECT reference outer query columns?
+	70. Can subquery in SELECT be used with DISTINCT?
+
+8. Subqueries in WHERE
+	71. How do you use subquery in WHERE clause?
+	72. Difference between subquery in WHERE and JOIN.
+	73. Can subquery in WHERE return multiple rows?
+	74. What happens if subquery in WHERE returns NULL?
+	75. Can subqueries in WHERE use aggregate functions?
+	76. How do you find the second-highest salary using subquery in WHERE?
+	77. Can subquery in WHERE be correlated?
+	78. Can subquery in WHERE use ORDER BY?
+	79. Is subquery in WHERE slower than join?
+	80. Can subquery in WHERE clause be replaced by EXISTS?
+
+9. Correlated Subqueries
+	81. What is a correlated subquery?
+	82. Difference between simple subquery and correlated subquery.
+	83. Does a correlated subquery run once or multiple times?
+	84. Can correlated subqueries be used in SELECT clause?
+	85. Example of correlated subquery in WHERE clause.
+	86. What happens if correlated subquery returns multiple rows?
+	87. Are correlated subqueries slower than joins?
+	88. Can correlated subqueries reference multiple columns from outer query?
+	89. Can correlated subqueries be rewritten as joins?
+	90. Can correlated subqueries use LIMIT?
+
+10. EXISTS vs IN
+	91. What is the difference between EXISTS and IN?
+	92. Which is faster: EXISTS or IN?
+	93. Can EXISTS return duplicate values?
+	94. How does NULL affect IN vs EXISTS?
+	95. Can EXISTS be used with correlated subqueries?
+	96. Can IN handle large lists better than EXISTS?
+	97. What happens if subquery in IN returns NULL?
+	98. Difference between NOT IN and NOT EXISTS.
+	99. Which is more efficient: JOIN vs EXISTS?
+	100. When should you prefer EXISTS over IN in MySQL?
+
+✅ That’s 100 SQL interview questions based on Joins & Subqueries.
+👉 Do you want me to next prepare 100 questions on Indexing, Keys & Optimization (INDEX, PRIMARY, FOREIGN, COMPOSITE, CLUSTERED, NON-CLUSTERED, Query Optimization) to keep expanding your full interview-prep bank?
+
+From <https://chatgpt.com/c/68bfc98b-5634-8321-b3d0-d1c200ce635b> 
+

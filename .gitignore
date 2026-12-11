@@ -1,0 +1,28 @@
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Local quota-check script containing hardcoded OAuth client credentials
+interview/mysql/scripts/check_model_quota.py
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local vector stores & downloaded model weights (>50MB / runtime artifacts)
+chroma_db/
+**/chroma_db/
+embeddings/
+**/embeddings/
+*.safetensors
+
+# Node dependencies
+node_modules/
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db

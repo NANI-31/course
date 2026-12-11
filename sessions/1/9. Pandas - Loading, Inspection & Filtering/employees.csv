@@ -1,0 +1,11 @@
+employee_id,name,department,age,gender,salary,joining_date,city
+101,Rahul,IT,25,Male,45000,2022-01-15,Hyderabad
+102,Priya,HR,28,Female,52000,2021-06-10,Bangalore
+103,Amit,IT,30,Male,65000,2020-03-20,Hyderabad
+104,Sneha,Finance,26,Female,48000,2023-02-01,Chennai
+105,Kiran,Sales,32,Male,58000,2019-11-15,Mumbai
+106,Anjali,IT,27,Female,,2022-08-12,Hyderabad
+107,Vikram,Finance,35,Male,75000,2018-04-25,Pune
+108,Meena,HR,29,Female,55000,2021-09-18,Bangalore
+109,Arjun,Sales,24,Male,38000,2024-01-10,Chennai
+110,Divya,IT,31,Female,70000,2019-07-05,Hyderabad

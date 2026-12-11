@@ -1,0 +1,122 @@
+Perfect 👍 Let’s build 100 SQL Interview Questions for ⏳ Transactions & Locks in MySQL.
+We’ll split into 6 subtopics (your list) with ~16–17 questions each, covering syntax, concepts, behavior, and tricky scenarios.
+
+⏳ 100 SQL Interview Questions – Transactions & Locks
+
+1. START TRANSACTION
+	1. What is a transaction in SQL?
+	2. What is the syntax for starting a transaction?
+	3. Difference between START TRANSACTION and BEGIN.
+	4. Does START TRANSACTION automatically disable autocommit?
+	5. What is the default autocommit behavior in MySQL?
+	6. Can you set isolation level when starting a transaction?
+	7. Can a transaction span multiple statements?
+	8. Can a transaction include DDL (CREATE, DROP)?
+	9. What happens if you run START TRANSACTION inside another transaction?
+	10. What is an implicit transaction?
+	11. Does MySQL support nested transactions?
+	12. What happens if the server crashes in the middle of a transaction?
+	13. Difference between START TRANSACTION and START TRANSACTION WITH CONSISTENT SNAPSHOT.
+	14. When is a transaction automatically committed?
+	15. What is the difference between implicit and explicit commit?
+	16. How does START TRANSACTION interact with connection pooling?
+	17. Can START TRANSACTION be used in read-only mode?
+
+2. COMMIT
+	18. What does COMMIT do in SQL?
+	19. What is the syntax for COMMIT?
+	20. Does COMMIT make changes permanent?
+	21. Can COMMIT be undone?
+	22. What happens if you forget to COMMIT a transaction?
+	23. Does COMMIT release locks?
+	24. Does COMMIT end a transaction?
+	25. Can COMMIT be issued automatically by MySQL?
+	26. What operations trigger implicit commit?
+	27. Can COMMIT happen during a trigger execution?
+	28. What is the difference between soft and hard commit?
+	29. Can COMMIT improve performance?
+	30. How does COMMIT interact with replication?
+	31. What is the effect of COMMIT in autocommit=1 mode?
+	32. Can COMMIT be conditional?
+	33. Does COMMIT flush changes to disk immediately?
+	34. How does COMMIT work in distributed transactions?
+
+3. ROLLBACK
+	35. What does ROLLBACK do in SQL?
+	36. What is the syntax for ROLLBACK?
+	37. Does ROLLBACK undo all statements in a transaction?
+	38. Can ROLLBACK undo DDL operations?
+	39. Can ROLLBACK undo a COMMIT?
+	40. Can you ROLLBACK to the beginning of a transaction?
+	41. What happens if you ROLLBACK without a transaction?
+	42. Does ROLLBACK release locks?
+	43. Does ROLLBACK end the transaction?
+	44. Can you ROLLBACK partially?
+	45. Difference between ROLLBACK and ROLLBACK TO SAVEPOINT.
+	46. Does ROLLBACK work with autocommit=1?
+	47. What happens if the server crashes during ROLLBACK?
+	48. Can triggers cause ROLLBACK?
+	49. What is the difference between full and partial rollback?
+	50. Does ROLLBACK affect temporary tables?
+	51. Does ROLLBACK restore sequences or AUTO_INCREMENT values?
+
+4. SAVEPOINT
+	52. What is a SAVEPOINT in SQL?
+	53. Syntax for creating a SAVEPOINT.
+	54. Can multiple SAVEPOINTs exist in one transaction?
+	55. What happens if you set multiple SAVEPOINTs with the same name?
+	56. Can SAVEPOINT be used after COMMIT?
+	57. Does SAVEPOINT persist after ROLLBACK?
+	58. Difference between SAVEPOINT and transaction start.
+	59. How to ROLLBACK to a SAVEPOINT?
+	60. Does rolling back to a SAVEPOINT release locks?
+	61. Can SAVEPOINT be nested?
+	62. Can SAVEPOINT names be dynamic?
+	63. Can SAVEPOINT be used inside stored procedures?
+	64. Are SAVEPOINTs available across sessions?
+	65. What happens if you rollback to a non-existing SAVEPOINT?
+	66. Does SAVEPOINT affect performance?
+	67. Can SAVEPOINT be used with DDL statements?
+	68. Does SAVEPOINT survive server restart?
+
+5. LOCK TABLES
+	69. What is the purpose of LOCK TABLES in MySQL?
+	70. Syntax for LOCK TABLES.
+	71. Difference between READ and WRITE lock.
+	72. Can multiple tables be locked in one statement?
+	73. Can you lock tables across multiple databases?
+	74. Does LOCK TABLES work inside a transaction?
+	75. What happens if a table is already locked by another session?
+	76. Difference between table-level locks and row-level locks.
+	77. Does LOCK TABLES block SELECT queries?
+	78. Can you lock a view using LOCK TABLES?
+	79. Does LOCK TABLES support partitioned tables?
+	80. Can you lock temporary tables?
+	81. Can you upgrade a READ lock to WRITE lock?
+	82. Can table locks lead to deadlocks?
+	83. How does LOCK TABLES affect performance?
+	84. Does LOCK TABLES time out if not available?
+	85. Does LOCK TABLES survive connection close?
+
+6. UNLOCK TABLES
+	86. What is the purpose of UNLOCK TABLES?
+	87. Syntax for UNLOCK TABLES.
+	88. Does COMMIT automatically unlock tables?
+	89. Does ROLLBACK automatically unlock tables?
+	90. Can you unlock only specific tables?
+	91. What happens if you run UNLOCK TABLES without locks?
+	92. Can one session unlock another session’s locks?
+	93. Does UNLOCK TABLES release row-level locks?
+	94. Does closing a connection automatically unlock tables?
+	95. What is the difference between implicit and explicit UNLOCK?
+	96. Can UNLOCK TABLES be used inside stored procedures?
+	97. Is UNLOCK TABLES needed in autocommit=1 mode?
+	98. What happens if the server crashes before UNLOCK TABLES?
+	99. Can UNLOCK TABLES fail due to privileges?
+	100. How to debug locking/unlocking issues in MySQL?
+
+✅ That’s a complete 100-question bank on Transactions & Locks in MySQL interviews.
+👉 Do you want me to now prepare the final category: Advanced SQL Performance & Optimization (EXPLAIN, ANALYZE, Query optimization, Partitioning, Sharding, etc.)?
+
+From <https://chatgpt.com/c/68bfc98b-5634-8321-b3d0-d1c200ce635b> 
+

@@ -1,0 +1,139 @@
+Nice 🚀
+Now let’s prepare 100 SQL interview questions for the category: 🔍 DQL (Data Query Language) / SELECT Queries, based on the 14 subtopics you listed.
+I’ll spread the questions so each subtopic is well-covered (6–8 each).
+
+🔍 100 SQL Interview Questions – DQL (SELECT Queries)
+
+1. SELECT Basics
+	1. What is the purpose of the SELECT statement?
+	2. Can you select all columns from a table without naming them?
+	3. Difference between SELECT * and selecting specific columns.
+	4. How do you select constant values (e.g., SELECT 1+1)?
+	5. Can you use SELECT without a FROM clause?
+	6. What’s the difference between SELECT in SQL vs MySQL?
+	7. How do you select unique combinations of multiple columns?
+
+2. SELECT with WHERE
+	8. What is the purpose of the WHERE clause?
+	9. Difference between WHERE and HAVING.
+	10. Can WHERE be used with aggregate functions?
+	11. How do you use comparison operators in WHERE?
+	12. How do you filter rows based on multiple conditions?
+	13. What is the effect of WHERE on NULL values?
+	14. How do you use WHERE with string values?
+
+3. SELECT with ORDER BY
+	15. What is the syntax of ORDER BY?
+	16. What is the default sorting order in ORDER BY?
+	17. How do you sort in descending order?
+	18. Can you sort by multiple columns?
+	19. Can you ORDER BY a column not in SELECT?
+	20. Difference between ORDER BY and GROUP BY.
+	21. What is the impact of ORDER BY on performance?
+
+4. SELECT with GROUP BY
+	22. What is the purpose of GROUP BY?
+	23. Can GROUP BY be used without aggregate functions?
+	24. Can GROUP BY be used with multiple columns?
+	25. Difference between GROUP BY and ORDER BY.
+	26. What happens if you SELECT a column not in GROUP BY?
+	27. How do you group rows by year from a DATE column?
+	28. Can GROUP BY be applied to expressions?
+
+5. SELECT with HAVING
+	29. What is the purpose of HAVING clause?
+	30. Difference between WHERE and HAVING with example.
+	31. Can HAVING be used without GROUP BY?
+	32. Can HAVING filter on aggregate functions?
+	33. How do you combine HAVING with ORDER BY?
+	34. Can HAVING use subqueries?
+	35. What happens if you use HAVING on non-aggregated column?
+
+6. SELECT DISTINCT
+	36. What is the use of DISTINCT?
+	37. Difference between DISTINCT and GROUP BY.
+	38. Can DISTINCT be used on multiple columns?
+	39. How do you count distinct values?
+	40. Can DISTINCT be applied on expressions (e.g., CONCAT)?
+	41. Can DISTINCT be used with aggregate functions?
+	42. Performance difference between DISTINCT and GROUP BY.
+
+7. SELECT LIMIT
+	43. What is the purpose of LIMIT?
+	44. Difference between LIMIT and TOP (SQL Server).
+	45. How do you select the first 10 rows?
+	46. How do you select rows 11–20 (pagination)?
+	47. Can LIMIT be combined with ORDER BY?
+	48. What happens if LIMIT number is larger than total rows?
+	49. Is LIMIT zero allowed?
+
+8. Aggregate Functions (COUNT, SUM, AVG, MAX, MIN)
+	50. What are aggregate functions in SQL?
+	51. Difference between COUNT(*) and COUNT(column).
+	52. How do you count only non-NULL values?
+	53. Can you use SUM on non-numeric columns?
+	54. Difference between AVG(column) and SUM(column)/COUNT(column).
+	55. How do you find maximum salary from a table?
+	56. Can aggregate functions be nested?
+	57. How do you use aggregate functions with GROUP BY?
+
+9. Aliases (AS)
+	58. What is the purpose of aliases in SQL?
+	59. Can you use alias without the AS keyword?
+	60. Can aliases be used in WHERE clause?
+	61. Difference between column alias and table alias.
+	62. Can aliases be used in ORDER BY?
+	63. How do you alias calculated columns?
+	64. Are aliases case-sensitive?
+
+10. BETWEEN Operator
+	65. What is the purpose of BETWEEN in SQL?
+	66. Is BETWEEN inclusive or exclusive?
+	67. Difference between BETWEEN 1 AND 10 and >=1 AND <=10.
+	68. Can BETWEEN be used with dates?
+	69. Can BETWEEN be used with strings?
+	70. What happens if lower bound > upper bound in BETWEEN?
+	71. Is BETWEEN faster than >= and <=?
+
+11. LIKE Operator
+	72. What is the LIKE operator used for?
+	73. Difference between % and _ in LIKE.
+	74. How do you find names starting with "A"?
+	75. How do you find names ending with "Z"?
+	76. Can LIKE be case-sensitive in MySQL?
+	77. Difference between LIKE and REGEXP.
+	78. Does LIKE work with numbers?
+
+12. IN and NOT IN
+	79. What is the purpose of IN operator?
+	80. Difference between IN and multiple OR conditions.
+	81. Can IN be used with subqueries?
+	82. What happens if IN list contains NULL?
+	83. Difference between IN and EXISTS.
+	84. Is NOT IN affected by NULL values?
+	85. Can IN be used with strings and numbers together?
+
+13. IS NULL and IS NOT NULL
+	86. Why can’t you use = NULL to check for NULL values?
+	87. Difference between IS NULL and = NULL.
+	88. How do you find rows where column is not NULL?
+	89. Can IS NULL be used with multiple columns?
+	90. Difference between NULL, empty string, and 0.
+	91. How does COUNT(*) treat NULL values?
+	92. Can IS NULL be used inside CASE statement?
+
+14. CASE Statement
+	93. What is the purpose of CASE in SQL?
+	94. What is the syntax of CASE statement?
+	95. Difference between simple CASE and searched CASE.
+	96. Can CASE return different data types?
+	97. Can CASE be used inside WHERE clause?
+	98. Can CASE be used in ORDER BY?
+	99. How do you use CASE to replace NULL values?
+	100. Can CASE be nested inside another CASE?
+
+✅ That’s 100 SQL interview questions fully based on DQL (SELECT Queries).
+Would you like me to next prepare 100 questions for JOINS (INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL JOIN, SELF JOIN, CROSS JOIN, NATURAL JOIN, etc.) so we continue building a complete SQL interview prep set?
+
+From <https://chatgpt.com/c/68bfc98b-5634-8321-b3d0-d1c200ce635b> 
+

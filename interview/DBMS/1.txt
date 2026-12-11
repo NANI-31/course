@@ -1,0 +1,148 @@
+Got it 👍
+You gave me a list of 20 MySQL basic concepts, and you want me to expand this into 100 SQL interview questions (based only on this category: Basic MySQL Concepts).
+Here’s a comprehensive list of 100 interview-style questions covering those topics from different angles (definition, differences, use-cases, syntax, and tricky edge cases).
+
+📘 100 SQL Interview Questions – Basic MySQL Concepts
+1. What is MySQL?
+	1. What is MySQL, and who develops it?
+	2. Is MySQL open source? Explain.
+	3. What is the default storage engine used in MySQL?
+	4. Difference between MySQL and SQL.
+	5. Can MySQL run on multiple platforms?
+2. Features of MySQL
+	6. What are the main features of MySQL?
+	7. Why is MySQL considered lightweight?
+	8. Does MySQL support triggers and stored procedures?
+	9. Is MySQL scalable? Explain.
+	10. What are limitations of MySQL?
+3. MySQL vs SQL
+	11. Difference between MySQL and SQL.
+	12. Is SQL a language or a database?
+	13. Can SQL work without a DBMS?
+	14. Give examples of other databases using SQL.
+	15. Which is faster: SQL query standard or MySQL-specific functions?
+4. RDBMS vs DBMS
+	16. Define DBMS and RDBMS.
+	17. Give two examples of DBMS and RDBMS each.
+	18. Why is MySQL considered RDBMS?
+	19. Difference between file system storage and DBMS.
+	20. Which is more secure: DBMS or RDBMS? Why?
+5. ACID Properties
+	21. What is Atomicity in databases?
+	22. Explain Consistency with an example.
+	23. Explain Isolation with real-world analogy.
+	24. What is Durability in ACID?
+	25. Does MySQL support ACID fully?
+6. Data Types in MySQL
+	26. What are numeric data types in MySQL?
+	27. Difference between CHAR and VARCHAR.
+	28. What is the difference between TEXT and VARCHAR?
+	29. What are DATE and DATETIME types?
+	30. Difference between FLOAT and DOUBLE.
+	31. What is the maximum size of VARCHAR?
+	32. Difference between signed and unsigned INT.
+	33. What is BLOB data type used for?
+	34. How do you store JSON in MySQL?
+	35. Which data type is best for storing Boolean values?
+7. Primary Key
+	36. What is a primary key?
+	37. Can a table have two primary keys?
+	38. Difference between primary key and unique key.
+	39. Can primary key values be NULL?
+	40. What happens if you insert duplicate primary key?
+8. Foreign Key
+	41. What is a foreign key?
+	42. Difference between primary key and foreign key.
+	43. Can a foreign key reference a non-primary key?
+	44. Can foreign key be NULL?
+	45. What is ON DELETE CASCADE?
+	46. What is ON UPDATE CASCADE?
+	47. Can a table reference itself using foreign key?
+	48. Difference between foreign key and join.
+	49. Can foreign key constraints be temporarily disabled?
+	50. What happens when referenced row is deleted?
+9. Unique Key
+	51. What is unique key constraint?
+	52. Can a table have multiple unique keys?
+	53. Difference between primary key and unique key.
+	54. Can unique key contain NULL values?
+	55. How is unique key enforced internally?
+10. Composite Key
+	56. What is a composite key?
+	57. Give an example of composite key.
+	58. Difference between composite key and primary key.
+	59. Can composite key include NULL values?
+	60. Can composite key span across multiple tables?
+11. NOT NULL Constraint
+	61. What is NOT NULL constraint?
+	62. Difference between NULL and empty string.
+	63. Can default values be NULL?
+	64. What happens if you insert NULL into NOT NULL column?
+	65. Can NOT NULL be applied on foreign key?
+12. DEFAULT Constraint
+	66. What is DEFAULT constraint?
+	67. How to set a default value in MySQL?
+	68. Can DEFAULT be set to NULL?
+	69. Can DEFAULT use functions like NOW()?
+	70. What happens if no value is inserted in column with DEFAULT?
+13. AUTO_INCREMENT
+	71. What is AUTO_INCREMENT in MySQL?
+	72. Can AUTO_INCREMENT be applied to multiple columns?
+	73. What happens if AUTO_INCREMENT column reaches max value?
+	74. Can AUTO_INCREMENT start with a custom value?
+	75. Difference between AUTO_INCREMENT and SEQUENCE.
+14. ENUM Data Type
+	76. What is ENUM data type?
+	77. Can ENUM store multiple values?
+	78. What happens if you insert a value not defined in ENUM?
+	79. What is the storage size of ENUM?
+	80. Is ENUM case-sensitive?
+15. SET Data Type
+	81. What is SET data type in MySQL?
+	82. How is SET different from ENUM?
+	83. Can SET contain multiple values?
+	84. What is the maximum number of elements in SET?
+	85. Can duplicate values exist in SET?
+16. NULL vs NOT NULL
+	86. What is difference between NULL and NOT NULL?
+	87. Can NULL be compared with = operator?
+	88. Difference between IS NULL and = NULL.
+	89. How does NULL affect aggregate functions like COUNT()?
+	90. Can indexes include NULL values?
+17. SQL Syntax Structure
+	91. What is the general SQL query structure?
+	92. Order of execution of SELECT query in MySQL.
+	93. Difference between DDL and DML statements.
+	94. What is TCL in SQL?
+	95. Can SQL statements be nested?
+18. Clauses vs Commands
+	96. Difference between SQL command and SQL clause.
+	97. Examples of SQL clauses.
+	98. Examples of SQL commands.
+	99. Is WHERE a clause or command?
+	100. Is CREATE TABLE a clause or command?
+Here are 10 interview questions focused on the topics of Case Sensitivity in MySQL and SQL Comments, starting with the number 101:
+
+19. Case Sensitivity in MySQL & SQL Comments – Interview Questions
+101. Is MySQL case-sensitive by default? Explain with respect to table names, column names, and data.
+102. How does the underlying operating system affect case sensitivity in MySQL?
+103. Are column names and aliases case-sensitive in MySQL queries? Justify your answer.
+104. How can you change the case sensitivity behavior of MySQL table names?
+105. What is the purpose of the lower_case_table_names system variable in MySQL?
+106. Give an example of a query that would behave differently on Windows vs. Linux due to case sensitivity.
+107. Are string comparisons in MySQL case-sensitive? How can you control this behavior?
+108. What is a collation in MySQL, and how does it impact case sensitivity in text comparisons?
+109. What are the different ways to write comments in SQL? Provide examples.
+110. Can you include a comment inside a SQL query without breaking its execution? Show with a sample query.
+
+Would you like answers or explanations for any of these questions as well?
+
+From <https://chatgpt.com/> 
+
+
+
+✅ That’s 100 MySQL interview questions strictly based on the basic category (20 concepts you listed).
+Would you like me to also expand similar 100 Qs for intermediate + advanced concepts (like joins, indexing, transactions, optimization, stored procedures, triggers, etc.) so you get a full 300-question bank for interviews?
+
+From <https://chatgpt.com/c/68bfc98b-5634-8321-b3d0-d1c200ce635b> 
+

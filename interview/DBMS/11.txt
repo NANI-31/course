@@ -1,0 +1,118 @@
+Perfect 🚀 Let’s wrap this series with 100 SQL Interview Questions on Performance & Optimization.
+We’ll split them into 4 subtopics (from your list) → each ~25 questions.
+
+📊 100 SQL Interview Questions – Performance & Optimization
+
+1. EXPLAIN Keyword (25 Questions)
+	1. What is the purpose of the EXPLAIN keyword in MySQL?
+	2. How do you use EXPLAIN with a SELECT statement?
+	3. What columns does EXPLAIN output?
+	4. What does the type column in EXPLAIN indicate?
+	5. Difference between ALL, INDEX, and CONST in EXPLAIN type.
+	6. What is the meaning of possible_keys in EXPLAIN?
+	7. What does key represent in the EXPLAIN output?
+	8. What is the significance of rows in EXPLAIN?
+	9. What does filtered mean in EXPLAIN?
+	10. What does Extra column in EXPLAIN indicate?
+	11. What does “Using index” in Extra mean?
+	12. What does “Using temporary” in Extra mean?
+	13. What does “Using filesort” in Extra mean?
+	14. How do you analyze JOIN performance using EXPLAIN?
+	15. What is the difference between EXPLAIN and EXPLAIN ANALYZE?
+	16. Can you use EXPLAIN on INSERT, UPDATE, DELETE?
+	17. What is the difference between EXPLAIN FORMAT=TRADITIONAL and EXPLAIN FORMAT=JSON?
+	18. How to interpret attached_condition in JSON format of EXPLAIN?
+	19. What does derived table mean in EXPLAIN?
+	20. How to detect missing indexes using EXPLAIN?
+	21. How to use EXPLAIN to debug subqueries?
+	22. How do indexes affect EXPLAIN output?
+	23. What is the difference between covering and non-covering indexes in EXPLAIN?
+	24. Can EXPLAIN show execution order of joins?
+	25. How do you optimize queries after analyzing EXPLAIN results?
+
+2. Query Optimization Basics (25 Questions)
+	26. What is query optimization in SQL?
+	27. Why is query optimization important?
+	28. What are some common query optimization techniques?
+	29. How does indexing improve query performance?
+	30. What are the downsides of too many indexes?
+	31. How does the query cache work in MySQL?
+	32. Why should SELECT * be avoided in queries?
+	33. How does LIMIT improve performance?
+	34. How does the ORDER BY clause affect performance?
+	35. What is the difference between WHERE and HAVING in terms of performance?
+	36. How does GROUP BY impact performance?
+	37. What are the best practices for optimizing JOINs?
+	38. Difference between correlated subquery and derived table in terms of performance.
+	39. How to avoid full table scans in MySQL?
+	40. What is a covering index, and why is it useful?
+	41. How does partitioning help in query optimization?
+	42. What is query execution plan caching?
+	43. How does denormalization improve read performance?
+	44. What role does normalization play in query optimization?
+	45. How does the choice of storage engine affect performance?
+	46. How does SELECT DISTINCT affect query performance?
+	47. Why should indexes be used carefully with INSERT/UPDATE/DELETE?
+	48. How to optimize queries with OR conditions?
+	49. What is the role of indexing in WHERE + ORDER BY queries?
+	50. What are optimizer hints in MySQL, and how are they used?
+
+3. Normalization (1NF, 2NF, 3NF) (25 Questions)
+	51. What is normalization in SQL?
+	52. Why is normalization important?
+	53. What are the goals of normalization?
+	54. What is 1NF (First Normal Form)?
+	55. Give an example of a table not in 1NF.
+	56. How do you convert a table into 1NF?
+	57. What is 2NF (Second Normal Form)?
+	58. Give an example of a table violating 2NF.
+	59. How do you convert a table into 2NF?
+	60. What is 3NF (Third Normal Form)?
+	61. Give an example of a table violating 3NF.
+	62. How do you convert a table into 3NF?
+	63. What is BCNF (Boyce-Codd Normal Form)?
+	64. Difference between 3NF and BCNF.
+	65. What is functional dependency?
+	66. Difference between partial dependency and transitive dependency.
+	67. What problems occur when a database is not normalized?
+	68. What are insert anomalies?
+	69. What are update anomalies?
+	70. What are delete anomalies?
+	71. Does normalization improve query performance?
+	72. Can normalization reduce data redundancy?
+	73. What is the tradeoff between normalization and performance?
+	74. Can normalization affect indexing strategies?
+	75. Why do OLTP databases prefer higher normalization?
+
+4. Denormalization (25 Questions)
+	76. What is denormalization in SQL?
+	77. Why is denormalization used?
+	78. How does denormalization improve performance?
+	79. What are the risks of denormalization?
+	80. Give an example where denormalization is beneficial.
+	81. Difference between normalization and denormalization.
+	82. Does denormalization increase redundancy?
+	83. How does denormalization affect storage requirements?
+	84. What is a lookup table in denormalization?
+	85. How does denormalization reduce JOINs?
+	86. What are common denormalization techniques?
+	87. When should denormalization not be used?
+	88. How does denormalization impact write operations?
+	89. What is precomputed summary table in denormalization?
+	90. Can denormalization affect indexing?
+	91. How does denormalization affect data consistency?
+	92. What are materialized views, and how are they related to denormalization?
+	93. What are star schemas and snowflake schemas in denormalization?
+	94. How does denormalization support OLAP systems?
+	95. What is horizontal denormalization?
+	96. What is vertical denormalization?
+	97. Can triggers help maintain denormalized tables?
+	98. Does denormalization impact backup and recovery?
+	99. Which is better for reporting systems: normalization or denormalization?
+	100. How do you decide the right balance between normalization and denormalization?
+
+✅ That’s a complete 100-question bank on Performance & Optimization in SQL.
+Would you like me to now combine all categories (Basic → Advanced) into a single 1000+ MySQL Interview Question Master List (with categorization) for quick revision?
+
+From <https://chatgpt.com/c/68bfc98b-5634-8321-b3d0-d1c200ce635b> 
+

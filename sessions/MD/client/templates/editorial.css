@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Inter:wght@400;600;700&display=swap');
+
+@page {
+    size: A4;
+    margin: 14mm 18mm 14mm 18mm;
+    @bottom-right {
+        content: counter(page);
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        font-size: 8.5pt;
+        color: #888888;
+    }
+}
+
+/* Hide Pandoc default title block/filename header */
+header,
+#title-block-header {
+    display: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    height: 0 !important;
+    min-height: 0 !important;
+    line-height: 0 !important;
+    border: none !important;
+}
+
+/* Ensure the first visible element on page 1 has zero top margin/padding */
+body > *:first-child,
+body > header + *,
+body > #title-block-header + *,
+body > section:first-child,
+body > section:first-child > *:first-child,
+h1:first-of-type,
+h2:first-of-type,
+p:first-of-type:first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+@media print {
+    body {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+    h1, h2, h3, h4 { break-after: avoid; }
+    table, pre, blockquote { break-inside: avoid; }
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Merriweather', Georgia, serif;
+    color: #111827;
+    line-height: 1.8;
+    font-size: 10.5pt;
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter', -apple-system, sans-serif;
+    color: #0f172a;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+h1 {
+    font-size: 26pt;
+    letter-spacing: -0.03em;
+    margin-bottom: 0.8em;
+    padding-bottom: 0.4em;
+    border-bottom: 2px solid #111;
+}
+
+h2 {
+    font-size: 16pt;
+    letter-spacing: -0.01em;
+    margin-top: 2em;
+    padding-bottom: 0.2em;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+h3 {
+    font-size: 13pt;
+    margin-top: 1.5em;
+}
+
+code {
+    font-family: Consolas, monospace;
+    font-size: 88%;
+    background-color: #f3f4f6;
+    color: #1f2937;
+    padding: 0.15em 0.35em;
+    border-radius: 4px;
+}
+
+pre {
+    background-color: #f9fafb;
+    border: 1px solid #e5e7eb;
+    padding: 14px 18px;
+    border-radius: 6px;
+    overflow-x: auto;
+    font-size: 9pt;
+}
+
+pre code {
+    background: transparent;
+    padding: 0;
+}
+
+/* Enhanced High-Contrast Syntax Highlighting */
+code span.im, code span.kw, code span.cf { color: #cf222e; font-weight: 600; }
+code span.bu { color: #8250df; font-weight: 600; }
+code span.fu { color: #8250df; }
+code span.st, code span.ch { color: #0a3069; font-weight: 500; }
+code span.op { color: #24292e; }
+code span.co { color: #6e7781; font-style: italic; }
+code span.dv, code span.fl { color: #0550ae; font-weight: 500; }
+code span.va { color: #1e293b !important; }
+
+blockquote {
+    font-style: italic;
+    border-left: 3px solid #111;
+    margin: 1.5em 0;
+    padding-left: 1.2em;
+    color: #4b5563;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5em 0;
+    font-size: 10pt;
+}
+
+th, td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #e5e7eb;
+    border-right: 1px solid #e5e7eb;
+    text-align: left;
+}
+
+th:last-child,
+td:last-child {
+    border-right: none;
+}
+
+th {
+    border-top: 1px solid #111;
+    border-bottom: 2px solid #111;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+}
+
+/* Lists */
+ul, ol {
+    padding-left: 48px;
+}
+
+/* Nested lists */
+ul ul, ol ol, ul ol, ol ul {
+    padding-left: 28px;
+}

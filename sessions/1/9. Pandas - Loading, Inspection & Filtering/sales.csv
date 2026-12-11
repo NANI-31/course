@@ -1,0 +1,16 @@
+order_id,employee_id,product,category,quantity,unit_price,order_date,region
+1001,101,Laptop,Electronics,2,55000,2026-01-05,South
+1002,105,Mobile,Electronics,5,18000,2026-01-06,West
+1003,103,Keyboard,Accessories,10,1200,2026-01-07,South
+1004,109,Mouse,Accessories,15,500,2026-01-08,South
+1005,102,Office Chair,Furniture,3,7500,2026-01-10,South
+1006,105,Laptop,Electronics,1,55000,2026-01-12,West
+1007,110,Mobile,Electronics,4,18000,2026-01-15,South
+1008,101,Monitor,Electronics,2,12000,2026-01-17,South
+1009,103,Mouse,Accessories,20,500,2026-01-20,South
+1010,109,Laptop,Electronics,1,55000,2026-01-22,South
+1011,107,Office Chair,Furniture,5,7500,2026-01-25,West
+1012,106,Keyboard,Accessories,8,1200,2026-01-27,South
+1013,108,Monitor,Electronics,3,12000,2026-02-02,South
+1014,105,Mobile,Electronics,2,18000,2026-02-05,West
+1015,110,Laptop,Electronics,2,55000,2026-02-10,South
